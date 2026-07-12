@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "crm-foundations",
+    "title": "CRM Software (UK & EU): Foundations, Capabilities & Design Gaps",
+    "topic": "CRM: Foundations, Capabilities & Design Gaps",
+    "tier": "1",
+    "market": "UK, EU",
+    "document_type": "foundation",
+    "category": "CRM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/01-crm/crm-foundations.md"
+  },
+  {
+    "id": "erp-foundations",
+    "title": "ERP Software (UK & EU): Foundations, Capabilities & Design Gaps",
+    "topic": "ERP: Foundations, Capabilities & Design Gaps",
+    "tier": "1",
+    "market": "UK, EU",
+    "document_type": "foundation",
+    "category": "ERP",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/02-erp/erp-foundations.md"
+  },
+  {
+    "id": "fsm-foundations",
+    "title": "Field Service Management Software (UK & EU): Foundations, Capabilities & Design Gaps",
+    "topic": "FSM: Foundations, Capabilities & Design Gaps",
+    "tier": "1",
+    "market": "UK, EU",
+    "document_type": "foundation",
+    "category": "FSM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/03-fsm/fsm-foundations.md"
+  },
+  {
+    "id": "market-uk-eu-landscape",
+    "title": "CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape",
+    "topic": "UK/EU Market Structure & Vendor Landscape",
+    "tier": "4",
+    "market": "UK, EU",
+    "document_type": "market-context",
+    "category": "Market",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/04-market/market-uk-eu-landscape.md"
+  }
+]

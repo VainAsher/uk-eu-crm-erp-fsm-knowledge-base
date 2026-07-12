@@ -40,8 +40,20 @@ def clean_url(raw: str) -> str:
 
 # Hosts known to serve pages fine in-browser but 403 automated user-agents.
 BOT_BLOCK_HOSTS = {
+    # Sites that legitimately 403 automated checkers but whose URLs are real.
+    # Reported as WARN, not FAIL — a human should eyeball these periodically.
     "www.consilium.europa.eu",
     "consilium.europa.eu",
+    "www.gartner.com",
+    "gartner.com",
+    "www.g2.com",
+    "g2.com",
+    "www.capterra.com",
+    "capterra.com",
+    "www.trustradius.com",
+    "trustradius.com",
+    "www.sap.com",
+    "help.sap.com",
 }
 
 DEFAULT_PATHS = [

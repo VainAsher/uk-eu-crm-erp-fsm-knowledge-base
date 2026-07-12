@@ -5,9 +5,19 @@
 
 Evidence-based, source-cited analysis of CRM, ERP and Field Service Management software in the UK & EU market — capabilities and design gaps.
 
-**0 documents** across **0 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
+**4 documents** across **4 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
 
-*Confidence: 0 High · 0 Medium · 0 Low.*  *Market: .*
+*Confidence: 0 High · 4 Medium · 0 Low.*  *Market: UK, EU 4.*
+
+## Class 1 — Category foundations (CRM / ERP / FSM)
+
+- [CRM Software (UK & EU): Foundations, Capabilities & Design Gaps](01-crm/crm-foundations.md) — *CRM: Foundations, Capabilities & Design Gaps* (UK, EU)
+- [ERP Software (UK & EU): Foundations, Capabilities & Design Gaps](02-erp/erp-foundations.md) — *ERP: Foundations, Capabilities & Design Gaps* (UK, EU)
+- [Field Service Management Software (UK & EU): Foundations, Capabilities & Design Gaps](03-fsm/fsm-foundations.md) — *FSM: Foundations, Capabilities & Design Gaps* (UK, EU)
+
+## Class 4 — Cross-cutting & market context
+
+- [CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape](04-market/market-uk-eu-landscape.md) — *UK/EU Market Structure & Vendor Landscape* (UK, EU)
 
 ## Knowledge graph
 
@@ -15,6 +25,26 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
 
     ```mermaid
     graph LR
+      subgraph Tier1["Tier 1"]
+        crm_foundations["crm-foundations"]
+        erp_foundations["erp-foundations"]
+        fsm_foundations["fsm-foundations"]
+      end
+      subgraph Tier4["Tier 4"]
+        market_uk_eu_landscape["market-uk-eu-landscape"]
+      end
+      crm_foundations -->|integrates with / bought| erp_foundations
+      crm_foundations -->|integrates with / bought| fsm_foundations
+      crm_foundations -->|integrates with / bought| market_uk_eu_landscape
+      erp_foundations -->|shares master data with| crm_foundations
+      erp_foundations -->|shares master data with| fsm_foundations
+      erp_foundations -->|shares master data with| market_uk_eu_landscape
+      fsm_foundations -->|depends on| crm_foundations
+      fsm_foundations -->|depends on| erp_foundations
+      fsm_foundations -->|depends on| market_uk_eu_landscape
+      market_uk_eu_landscape -->|provides market context | crm_foundations
+      market_uk_eu_landscape -->|provides market context | erp_foundations
+      market_uk_eu_landscape -->|provides market context | fsm_foundations
     ```
 
 ## Machine-readable exports

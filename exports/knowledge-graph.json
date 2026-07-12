@@ -1,4 +1,158 @@
 {
-  "nodes": [],
-  "edges": []
+  "nodes": [
+    {
+      "id": "crm-foundations",
+      "title": "CRM Software (UK & EU): Foundations, Capabilities & Design Gaps",
+      "topic": "CRM: Foundations, Capabilities & Design Gaps",
+      "tier": "1",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/01-crm/crm-foundations.md",
+      "category": "CRM",
+      "document_type": "foundation",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "erp-foundations",
+        "fsm-foundations",
+        "market-uk-eu-landscape"
+      ]
+    },
+    {
+      "id": "erp-foundations",
+      "title": "ERP Software (UK & EU): Foundations, Capabilities & Design Gaps",
+      "topic": "ERP: Foundations, Capabilities & Design Gaps",
+      "tier": "1",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/02-erp/erp-foundations.md",
+      "category": "ERP",
+      "document_type": "foundation",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "fsm-foundations",
+        "market-uk-eu-landscape"
+      ]
+    },
+    {
+      "id": "fsm-foundations",
+      "title": "Field Service Management Software (UK & EU): Foundations, Capabilities & Design Gaps",
+      "topic": "FSM: Foundations, Capabilities & Design Gaps",
+      "tier": "1",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/03-fsm/fsm-foundations.md",
+      "category": "FSM",
+      "document_type": "foundation",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "erp-foundations",
+        "market-uk-eu-landscape"
+      ]
+    },
+    {
+      "id": "market-uk-eu-landscape",
+      "title": "CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape",
+      "topic": "UK/EU Market Structure & Vendor Landscape",
+      "tier": "4",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/04-market/market-uk-eu-landscape.md",
+      "category": "Market",
+      "document_type": "market-context",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "erp-foundations",
+        "fsm-foundations"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "crm-foundations",
+      "to": "erp-foundations",
+      "rel": "integrates with / bought alongside; shares customer model with; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "crm-foundations",
+      "to": "fsm-foundations",
+      "rel": "integrates with / bought alongside; shares customer model with; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "crm-foundations",
+      "to": "market-uk-eu-landscape",
+      "rel": "integrates with / bought alongside; shares customer model with; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "erp-foundations",
+      "to": "crm-foundations",
+      "rel": "shares master data with; provides finance/inventory backend for; situated within",
+      "target": "known"
+    },
+    {
+      "from": "erp-foundations",
+      "to": "fsm-foundations",
+      "rel": "shares master data with; provides finance/inventory backend for; situated within",
+      "target": "known"
+    },
+    {
+      "from": "erp-foundations",
+      "to": "market-uk-eu-landscape",
+      "rel": "shares master data with; provides finance/inventory backend for; situated within",
+      "target": "known"
+    },
+    {
+      "from": "fsm-foundations",
+      "to": "crm-foundations",
+      "rel": "depends on; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "fsm-foundations",
+      "to": "erp-foundations",
+      "rel": "depends on; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "fsm-foundations",
+      "to": "market-uk-eu-landscape",
+      "rel": "depends on; contextualised by",
+      "target": "known"
+    },
+    {
+      "from": "market-uk-eu-landscape",
+      "to": "crm-foundations",
+      "rel": "provides market context for",
+      "target": "known"
+    },
+    {
+      "from": "market-uk-eu-landscape",
+      "to": "erp-foundations",
+      "rel": "provides market context for",
+      "target": "known"
+    },
+    {
+      "from": "market-uk-eu-landscape",
+      "to": "fsm-foundations",
+      "rel": "provides market context for",
+      "target": "known"
+    }
+  ]
 }

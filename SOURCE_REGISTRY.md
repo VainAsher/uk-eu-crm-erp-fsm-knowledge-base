@@ -28,6 +28,35 @@ a stable key, and classified. Documents reference sources by key.
 
 ## Registry
 
+Each document's own **References** section is the complete, CI-link-checked
+citation list for that document. This registry indexes shared, cross-document
+and glossary-referenced sources (so every glossary source-key resolves). Keys
+are stable; reuse an existing key rather than minting a duplicate.
+
 | Key | Source | Class | Publisher | URL |
 |-----|--------|-------|-----------|-----|
-| *none yet — populated as documents are researched* | | | | |
+| sf-pipeline-forecast | Opportunities & pipeline / forecast detail | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sales.forecasts3_opportunity_detail.htm&type=5 |
+| sf-edition-limits | Edition limits | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sf.overview_edition_limits.htm&type=5 |
+| salesforceben-governor-limits | What Are Salesforce Governor Limits? | Practitioner | Salesforce Ben | https://www.salesforceben.com/what-are-salesforce-governor-limits-best-practices-examples/ |
+| hubspot-pipelines | Set up and customize pipelines | Primary | HubSpot | https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines |
+| pipedrive-pricing | Pipedrive Pricing | Primary | Pipedrive | https://www.pipedrive.com/en/pricing |
+| ico-lawful-basis | A guide to lawful basis (UK GDPR) | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/ |
+| ico-consent | Consent (UK GDPR lawful basis) | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/ |
+| ico-pecr-comply | How to comply with the PECR electronic-mail rules (soft opt-in) | Primary | ICO | https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/ |
+| leggov-pecr-2003 | PECR 2003 (SI 2003/2426) | Primary | legislation.gov.uk | https://www.legislation.gov.uk/uksi/2003/2426/contents/made |
+| eurlex-gdpr | Regulation (EU) 2016/679 (GDPR) | Primary | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng |
+| sap-universal-journal | Universal Journal (S/4HANA Cloud) | Primary | SAP | https://help.sap.com/docs/SAP_S4HANA_CLOUD/0fa84c9d9c634132b7c4abb9ffdd8f06/523b8a55559ad007e10000000a44538d.html |
+| oracle-netsuite-multibook | NetSuite Multi-Book Accounting Overview | Primary | Oracle | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_3831567542.html |
+| govuk-mtd-vat | Making Tax Digital for VAT (collection) | Primary | GOV.UK / HMRC | https://www.gov.uk/government/collections/making-tax-digital-for-vat |
+| govuk-running-payroll | Running payroll: reporting to HMRC (FPS/EPS) | Primary | GOV.UK | https://www.gov.uk/running-payroll |
+| ec-vida | VAT in the Digital Age (ViDA) | Primary | European Commission (DG TAXUD) | https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en |
+| ec-en16931-einvoicing | Obtaining a copy of EN 16931 (eInvoicing standard) | Primary | European Commission | https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108971/Obtaining+a+copy+of+the+European+standard+on+eInvoicing |
+| salesforce-fsm-offline-parent | Work with Offline Priming in the Field Service Mobile App | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.mfs_offline_parent.htm&language=en_US&type=5 |
+| salesforce-fsm-inventory | Manage Your Inventory (Field Service) | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.fs_manage_your_inventory.htm&type=5 |
+| ms-d365fs-rso-overview | Overview of Resource Scheduling Optimization | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/rso-overview |
+| ms-d365fs-connected | Connected Field Service (IoT) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/connected-field-service |
+| msft-d365-sales-pricing | Dynamics 365 Sales Pricing | Primary | Microsoft | https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing |
+| msft-eu-data-boundary | EU Data Boundary | Primary | Microsoft | https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn |
+| edpb-schrems2-recs | Recommendations 01/2020 on measures that supplement transfer tools | Primary | EDPB | https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en |
+| mdf-europe-cloud-erp | Europe Cloud ERP Market Size, Share & Growth | Analyst | MarketDataForecast | https://www.marketdataforecast.com/market-reports/europe-cloud-erp-market |
+| nutshell-salesforce-issues | Salesforce issues: TCO analysis | Practitioner | Nutshell | https://www.nutshell.com/nutshell-vs-salesforce/salesforce-issues |

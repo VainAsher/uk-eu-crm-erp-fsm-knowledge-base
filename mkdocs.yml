@@ -41,3 +41,9 @@ plugins:
   - search
 nav:
   - Home: index.md
+  - "Class 1 — Category foundations (CRM / ERP / FSM)":
+      - "CRM Software (UK & EU): Foundations, Capabilities & Design Gaps": 01-crm/crm-foundations.md
+      - "ERP Software (UK & EU): Foundations, Capabilities & Design Gaps": 02-erp/erp-foundations.md
+      - "Field Service Management Software (UK & EU): Foundations, Capabilities & Design Gaps": 03-fsm/fsm-foundations.md
+  - "Class 4 — Cross-cutting & market context":
+      - "CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape": 04-market/market-uk-eu-landscape.md

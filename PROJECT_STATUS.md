@@ -1,8 +1,8 @@
 # Project Status
 
 **Last updated:** 2026-07-12
-**Maturity:** Stage 1 of 10 — *bootstrapped; taxonomy & template proposed;
-awaiting human scope approval before document generation.*
+**Maturity:** Stage 2 of 10 — *Cluster 1 (4 foundations) approved & frozen at
+v1.0.0 (release 0.2.0). FSM depth/gap cluster generating next.*
 
 ## Maturity model
 
@@ -31,8 +31,11 @@ awaiting human scope approval before document generation.*
 
 ## In progress
 
-- **Awaiting human approval** of scope (see `PROJECT_HANDOVER.md` §4) before the
-  first document-generation cluster runs.
+- **Scope approved (2026-07-12):** first cluster = one foundation per category
+  (`crm-foundations`, `erp-foundations`, `fsm-foundations`) + `market-uk-eu-landscape`.
+  Anchor evidence across the full SME→enterprise spectrum; lead with the design-gap
+  thesis; vendor-neutral. First cluster generating now; will stop at the human gate
+  before freezing.
 
 ## Repository statistics
 
