@@ -1,7 +1,7 @@
 {
-  "documents": 9,
-  "chunks": 207,
-  "total_tokens_estimate": 86160,
+  "documents": 13,
+  "chunks": 299,
+  "total_tokens_estimate": 134530,
   "chunk_fields": [
     "chunk_id",
     "doc_id",

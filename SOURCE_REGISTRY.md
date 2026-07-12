@@ -75,3 +75,22 @@ are stable; reuse an existing key rather than minting a duplicate.
 | ms-cfs-architecture | How Connected Field Service with IoT Hub works | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/connected-field-service-architecture |
 | ifs-apm | Asset Performance Management (IFS Cloud EAM) | Primary | IFS | https://www.ifs.com/en/products/alm/eam/ifs-cloud-eam/asset-performance-management |
 | iso-23247-1 | ISO 23247-1:2021 — Digital twin framework for manufacturing | Primary | ISO | https://www.iso.org/standard/75066.html |
+| sf-custom-objects | Create Custom Objects | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=platform.dev_objectcreate_task_parent.htm&type=5 |
+| sf-matching-rules | Matching Rules | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sf.matching_rules_about.htm&type=5 |
+| sf-api-rolling-limits | Understanding API Rolling Limits | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=002888831&language=en_US&type=1 |
+| sf-mulesoft | MuleSoft (integration/API platform) | Primary | Salesforce | https://www.salesforce.com/mulesoft/ |
+| sf-change-data-capture | Change Data Capture | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=platform.change_data_capture.htm&type=5 |
+| sf-data-cloud | Data Cloud (introduction) | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=platform.data_cloud_intro.htm&type=5 |
+| ms-d365-predictive-lead-scoring | Prioritize leads through predictive scores | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/sales/work-predictive-lead-scoring |
+| sf-lead-assignment-rules | Guidelines for Assignment Rules | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.customize_leadrules.htm&language=en_US&type=5 |
+| sf-collaborative-forecasts | Set Up Collaborative Forecasts | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sf.forecasts3_setup_intro.htm&language=en_US&type=5 |
+| sf-sales-engagement-cadences | Cadence Builder (Sales Engagement) | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sales.hvs_cadences.htm&language=en_US&type=5 |
+| sf-einstein-activity-capture | Setup Considerations for Einstein Activity Capture | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sales.aac_setup_things_to_know.htm&language=en_US&type=5 |
+| sf-cpq-quotes | Create and Edit Salesforce CPQ Quotes | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sales.cpq_make_a_quote.htm&language=en_US&type=5 |
+| sf-service-cases | Set Up and Manage Cases in Service Cloud | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.cases_intro.htm&type=5 |
+| sf-agentforce | Agentforce (agentic AI platform) | Primary | Salesforce | https://www.salesforce.com/agentforce/ |
+| ms-d365cs-omnichannel | Omnichannel for Customer Service (introduction) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/customer-service/introduction-omnichannel |
+| ms-d365cs-copilot | Manage Copilot features in Customer Service | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-copilot-features |
+| zendesk-ai-agents | AI agents / Zendesk AI | Primary | Zendesk | https://www.zendesk.com/service/ai/ |
+| ms-ci-consent-settings | Consent management overview (real-time marketing compliance settings) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-compliance-settings |
+| sf-pardot-pref-pages | Considerations for Using Email Preference Pages (Account Engagement) | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=mktg.pardot_emails_preference_center_considerations.htm&type=5 |

@@ -190,6 +190,93 @@
         "fsm-assets-iot-predictive",
         "erp-foundations"
       ]
+    },
+    {
+      "id": "crm-sales-lead-management",
+      "title": "CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps",
+      "topic": "CRM Sales & Lead Management",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/01-crm/crm-sales-lead-management.md",
+      "category": "CRM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "crm-marketing-automation-consent",
+        "crm-service-case-management",
+        "crm-data-integration",
+        "erp-foundations"
+      ]
+    },
+    {
+      "id": "crm-marketing-automation-consent",
+      "title": "CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps",
+      "topic": "CRM Marketing Automation & Consent",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/01-crm/crm-marketing-automation-consent.md",
+      "category": "CRM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "crm-sales-lead-management",
+        "crm-service-case-management",
+        "crm-data-integration"
+      ]
+    },
+    {
+      "id": "crm-service-case-management",
+      "title": "CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps",
+      "topic": "CRM Customer Service & Case Management",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/01-crm/crm-service-case-management.md",
+      "category": "CRM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "crm-sales-lead-management",
+        "crm-marketing-automation-consent",
+        "crm-data-integration",
+        "fsm-foundations"
+      ]
+    },
+    {
+      "id": "crm-data-integration",
+      "title": "CRM Data Model, Quality & Integration (UK & EU): Capabilities & Design Gaps",
+      "topic": "CRM Data Model, Quality & Integration",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/01-crm/crm-data-integration.md",
+      "category": "CRM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "crm-foundations",
+        "crm-sales-lead-management",
+        "crm-marketing-automation-consent",
+        "crm-service-case-management",
+        "erp-foundations"
+      ]
     }
   ],
   "edges": [
@@ -419,6 +506,120 @@
       "from": "fsm-contracts-slas-billing",
       "to": "erp-foundations",
       "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
+      "target": "known"
+    },
+    {
+      "from": "crm-sales-lead-management",
+      "to": "crm-foundations",
+      "rel": "deepens; hands consent posture to; shares account/contact model with; depends on integration analysis of; hands won deals to",
+      "target": "known"
+    },
+    {
+      "from": "crm-sales-lead-management",
+      "to": "crm-marketing-automation-consent",
+      "rel": "deepens; hands consent posture to; shares account/contact model with; depends on integration analysis of; hands won deals to",
+      "target": "known"
+    },
+    {
+      "from": "crm-sales-lead-management",
+      "to": "crm-service-case-management",
+      "rel": "deepens; hands consent posture to; shares account/contact model with; depends on integration analysis of; hands won deals to",
+      "target": "known"
+    },
+    {
+      "from": "crm-sales-lead-management",
+      "to": "crm-data-integration",
+      "rel": "deepens; hands consent posture to; shares account/contact model with; depends on integration analysis of; hands won deals to",
+      "target": "known"
+    },
+    {
+      "from": "crm-sales-lead-management",
+      "to": "erp-foundations",
+      "rel": "deepens; hands consent posture to; shares account/contact model with; depends on integration analysis of; hands won deals to",
+      "target": "known"
+    },
+    {
+      "from": "crm-marketing-automation-consent",
+      "to": "crm-foundations",
+      "rel": "deepens; exchanges scoring/consent with; shares consent model with; depends on erasure/reconciliation architecture of",
+      "target": "known"
+    },
+    {
+      "from": "crm-marketing-automation-consent",
+      "to": "crm-sales-lead-management",
+      "rel": "deepens; exchanges scoring/consent with; shares consent model with; depends on erasure/reconciliation architecture of",
+      "target": "known"
+    },
+    {
+      "from": "crm-marketing-automation-consent",
+      "to": "crm-service-case-management",
+      "rel": "deepens; exchanges scoring/consent with; shares consent model with; depends on erasure/reconciliation architecture of",
+      "target": "known"
+    },
+    {
+      "from": "crm-marketing-automation-consent",
+      "to": "crm-data-integration",
+      "rel": "deepens; exchanges scoring/consent with; shares consent model with; depends on erasure/reconciliation architecture of",
+      "target": "known"
+    },
+    {
+      "from": "crm-service-case-management",
+      "to": "crm-foundations",
+      "rel": "deepens; shares account/contact model with; shares consent/preference model with; depends on single-customer-view of; bounded by field dispatch of",
+      "target": "known"
+    },
+    {
+      "from": "crm-service-case-management",
+      "to": "crm-sales-lead-management",
+      "rel": "deepens; shares account/contact model with; shares consent/preference model with; depends on single-customer-view of; bounded by field dispatch of",
+      "target": "known"
+    },
+    {
+      "from": "crm-service-case-management",
+      "to": "crm-marketing-automation-consent",
+      "rel": "deepens; shares account/contact model with; shares consent/preference model with; depends on single-customer-view of; bounded by field dispatch of",
+      "target": "known"
+    },
+    {
+      "from": "crm-service-case-management",
+      "to": "crm-data-integration",
+      "rel": "deepens; shares account/contact model with; shares consent/preference model with; depends on single-customer-view of; bounded by field dispatch of",
+      "target": "known"
+    },
+    {
+      "from": "crm-service-case-management",
+      "to": "fsm-foundations",
+      "rel": "deepens; shares account/contact model with; shares consent/preference model with; depends on single-customer-view of; bounded by field dispatch of",
+      "target": "known"
+    },
+    {
+      "from": "crm-data-integration",
+      "to": "crm-foundations",
+      "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
+      "target": "known"
+    },
+    {
+      "from": "crm-data-integration",
+      "to": "crm-sales-lead-management",
+      "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
+      "target": "known"
+    },
+    {
+      "from": "crm-data-integration",
+      "to": "crm-marketing-automation-consent",
+      "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
+      "target": "known"
+    },
+    {
+      "from": "crm-data-integration",
+      "to": "crm-service-case-management",
+      "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
+      "target": "known"
+    },
+    {
+      "from": "crm-data-integration",
+      "to": "erp-foundations",
+      "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
       "target": "known"
     }
   ]

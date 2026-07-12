@@ -5,6 +5,10 @@ graph LR
     fsm_foundations["fsm-foundations"]
   end
   subgraph Tier2["Tier 2"]
+    crm_data_integration["crm-data-integration"]
+    crm_marketing_automation_consent["crm-marketing-automation-consent"]
+    crm_sales_lead_management["crm-sales-lead-management"]
+    crm_service_case_management["crm-service-case-management"]
     fsm_assets_iot_predictive["fsm-assets-iot-predictive"]
     fsm_contracts_slas_billing["fsm-contracts-slas-billing"]
     fsm_mobile_offline["fsm-mobile-offline"]
@@ -52,3 +56,22 @@ graph LR
   fsm_contracts_slas_billing -->|deepens| fsm_assets_iot_predictive
   fsm_contracts_slas_billing -->|deepens| fsm_scheduling_dispatch
   fsm_contracts_slas_billing -->|deepens| erp_foundations
+  crm_sales_lead_management -->|deepens| crm_foundations
+  crm_sales_lead_management -->|deepens| crm_marketing_automation_consent
+  crm_sales_lead_management -->|deepens| crm_service_case_management
+  crm_sales_lead_management -->|deepens| crm_data_integration
+  crm_sales_lead_management -->|deepens| erp_foundations
+  crm_marketing_automation_consent -->|deepens| crm_foundations
+  crm_marketing_automation_consent -->|deepens| crm_sales_lead_management
+  crm_marketing_automation_consent -->|deepens| crm_service_case_management
+  crm_marketing_automation_consent -->|deepens| crm_data_integration
+  crm_service_case_management -->|deepens| crm_foundations
+  crm_service_case_management -->|deepens| crm_sales_lead_management
+  crm_service_case_management -->|deepens| crm_marketing_automation_consent
+  crm_service_case_management -->|deepens| crm_data_integration
+  crm_service_case_management -->|deepens| fsm_foundations
+  crm_data_integration -->|deepens| crm_foundations
+  crm_data_integration -->|deepens| crm_sales_lead_management
+  crm_data_integration -->|deepens| crm_marketing_automation_consent
+  crm_data_integration -->|deepens| crm_service_case_management
+  crm_data_integration -->|deepens| erp_foundations

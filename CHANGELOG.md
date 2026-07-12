@@ -6,7 +6,20 @@ date-based releases (see `RELEASE_HISTORY.md`).
 
 ## [Unreleased]
 
-*Cluster 2 frozen. Standing auto-approve-on-green mandate active. Next: CRM depth.*
+*Cluster 3 frozen. Next: ERP depth, then cross-cutting (integration, data protection, AI).*
+
+## [0.4.0] — 2026-07-12
+
+### Added (Cluster 3 — CRM depth; auto-approved on green QA)
+
+- `docs/01-crm/crm-sales-lead-management.md` — lead-scoring thresholds/opacity, forecast reliability, EAC reporting-silo, CPQ end-of-sale. Medium.
+- `docs/01-crm/crm-marketing-automation-consent.md` — consent modelled as stored attribute not a first-class send gate; MS enforcement model as counter-example; EDPB deceptive-design + Nouwens. Medium.
+- `docs/01-crm/crm-service-case-management.md` — omnichannel fragmentation, AI-deflection vs 64% customer preference (two Gartner surveys), KB staleness. Medium.
+- `docs/01-crm/crm-data-integration.md` — data-model rigidity/governor limits, matching-vs-duplicate rules, CRM↔ERP sync, iPaaS cost. Medium.
+
+### Changed
+
+- `MASTER_INDEX`, `GLOSSARY` (+21 terms), `SOURCE_REGISTRY` (+19 glossary-referenced keys) merged; exports + site regenerated. CRM category now has full depth coverage.
 
 ## [0.3.0] — 2026-07-12
 

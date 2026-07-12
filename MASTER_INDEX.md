@@ -3,7 +3,7 @@
 Catalogue of all knowledge-base documents. Updated by the orchestrator after
 every approved document.
 
-**Last updated:** 2026-07-12 — Cluster 2 (5 FSM depth docs) approved & frozen at v1.0.0 (release 0.3.0). **9 documents.**
+**Last updated:** 2026-07-12 — Cluster 3 (4 CRM depth docs) approved & frozen at v1.0.0 (release 0.4.0). **13 documents.**
 
 ## Legend
 
@@ -24,6 +24,10 @@ Category: `CRM` · `ERP` · `FSM` · `Cross-cutting` · `Market`
 | fsm-work-orders-parts | FSM Work Orders, Parts & Returns (UK & EU): Capabilities & Design Gaps | FSM Work Orders, Parts & Returns | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/03-fsm/fsm-work-orders-parts.md` |
 | fsm-assets-iot-predictive | FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps | FSM Assets, IoT & Predictive Service | 2 | UK, EU | 1.0.0 | approved | Low | `docs/03-fsm/fsm-assets-iot-predictive.md` |
 | fsm-contracts-slas-billing | FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps | FSM Contracts, SLAs & Billing | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/03-fsm/fsm-contracts-slas-billing.md` |
+| crm-sales-lead-management | CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps | CRM Sales & Lead Management | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-sales-lead-management.md` |
+| crm-marketing-automation-consent | CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps | CRM Marketing Automation & Consent | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-marketing-automation-consent.md` |
+| crm-service-case-management | CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps | CRM Customer Service & Case Management | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-service-case-management.md` |
+| crm-data-integration | CRM Data Model, Quality & Integration (UK & EU): Capabilities & Design Gaps | CRM Data Model, Quality & Integration | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-data-integration.md` |
 
 ## Topic coverage
 
@@ -41,7 +45,10 @@ sub-topics beneath each category.
 | FSM work orders, parts & returns | FSM | ✅ `fsm-work-orders-parts` (v1.0.0) |
 | FSM assets, IoT & predictive service | FSM | ✅ `fsm-assets-iot-predictive` (v1.0.0) |
 | FSM contracts, SLAs & billing | FSM | ✅ `fsm-contracts-slas-billing` (v1.0.0) |
-| CRM sales, marketing-consent, service | CRM | depth — next cluster |
+| CRM sales & lead management | CRM | ✅ `crm-sales-lead-management` (v1.0.0) |
+| CRM marketing automation & consent | CRM | ✅ `crm-marketing-automation-consent` (v1.0.0) |
+| CRM customer service & case management | CRM | ✅ `crm-service-case-management` (v1.0.0) |
+| CRM data model, quality & integration | CRM | ✅ `crm-data-integration` (v1.0.0) |
 | ERP finance, inventory, HR/payroll | ERP | depth — planned |
 | Integration & platform architecture | Cross-cutting | planned |
 | Data protection, residency & compliance | Cross-cutting | planned |
@@ -60,3 +67,7 @@ sub-topics beneath each category.
 - `fsm-work-orders-parts` → *deepens* → `fsm-foundations`; *depends on booking mechanics of* → `fsm-scheduling-dispatch`; *records consumption via* → `fsm-mobile-offline`; *updates service history of* → `fsm-assets-iot-predictive`; *supplies parts/warranty data to* → `fsm-contracts-slas-billing`; *hands off inventory/finance to* → `erp-foundations`
 - `fsm-assets-iot-predictive` → *deepens* → `fsm-foundations`; *feeds work orders into* → `fsm-work-orders-parts`; *triggers scheduling in* → `fsm-scheduling-dispatch`; *surfaces telemetry in* → `fsm-mobile-offline`; *enables outcome/uptime contracts in* → `fsm-contracts-slas-billing`
 - `fsm-contracts-slas-billing` → *deepens* → `fsm-foundations`; *consumes entitlements from* → `fsm-work-orders-parts`; *prices uptime from* → `fsm-assets-iot-predictive`; *generates visits into* → `fsm-scheduling-dispatch`; *bills through* → `erp-foundations`
+- `crm-sales-lead-management` → *deepens* → `crm-foundations`; *hands consent posture to* → `crm-marketing-automation-consent`; *shares account/contact model with* → `crm-service-case-management`; *depends on integration analysis of* → `crm-data-integration`; *hands won deals to* → `erp-foundations`
+- `crm-marketing-automation-consent` → *deepens* → `crm-foundations`; *exchanges scoring/consent with* → `crm-sales-lead-management`; *shares consent model with* → `crm-service-case-management`; *depends on erasure/reconciliation architecture of* → `crm-data-integration`
+- `crm-service-case-management` → *deepens* → `crm-foundations`; *shares account/contact model with* → `crm-sales-lead-management`; *shares consent/preference model with* → `crm-marketing-automation-consent`; *depends on single-customer-view of* → `crm-data-integration`; *bounded by field dispatch of* → `fsm-foundations`
+- `crm-data-integration` → *deepens* → `crm-foundations`; *supplies data model/dedupe to* → `crm-sales-lead-management`; *provides record accuracy/consent-data model for* → `crm-marketing-automation-consent`; *governs data quality for* → `crm-service-case-management`; *syncs master data with* → `erp-foundations`

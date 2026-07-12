@@ -1,9 +1,9 @@
 # Project Status
 
 **Last updated:** 2026-07-12
-**Maturity:** Stage 5 of 10 — *9 documents frozen (4 foundations + 5 FSM depth;
-releases 0.2.0–0.3.0). Standing auto-approve-on-green mandate active. CRM depth
-cluster generating next.*
+**Maturity:** Stage 6 of 10 — *13 documents frozen (4 foundations + 5 FSM depth +
+4 CRM depth; releases 0.2.0–0.4.0). FSM and CRM categories fully deep. Standing
+auto-approve-on-green mandate active. ERP depth, then cross-cutting, next.*
 
 ## Maturity model
 

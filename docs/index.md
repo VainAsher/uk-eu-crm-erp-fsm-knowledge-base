@@ -5,9 +5,9 @@
 
 Evidence-based, source-cited analysis of CRM, ERP and Field Service Management software in the UK & EU market — capabilities and design gaps.
 
-**9 documents** across **9 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
+**13 documents** across **13 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
 
-*Confidence: 0 High · 8 Medium · 1 Low.*  *Market: UK, EU 9.*
+*Confidence: 0 High · 12 Medium · 1 Low.*  *Market: UK, EU 13.*
 
 ## Class 1 — Category foundations (CRM / ERP / FSM)
 
@@ -17,6 +17,10 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
 
 ## Class 2 — Capability deep-dives
 
+- [CRM Data Model, Quality & Integration (UK & EU): Capabilities & Design Gaps](01-crm/crm-data-integration.md) — *CRM Data Model, Quality & Integration* (UK, EU)
+- [CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps](01-crm/crm-marketing-automation-consent.md) — *CRM Marketing Automation & Consent* (UK, EU)
+- [CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps](01-crm/crm-sales-lead-management.md) — *CRM Sales & Lead Management* (UK, EU)
+- [CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps](01-crm/crm-service-case-management.md) — *CRM Customer Service & Case Management* (UK, EU)
 - [FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-assets-iot-predictive.md) — *FSM Assets, IoT & Predictive Service* (UK, EU)
 - [FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-contracts-slas-billing.md) — *FSM Contracts, SLAs & Billing* (UK, EU)
 - [FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-mobile-offline.md) — *FSM Mobile Experience & Offline* (UK, EU)
@@ -39,6 +43,10 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
         fsm_foundations["fsm-foundations"]
       end
       subgraph Tier2["Tier 2"]
+        crm_data_integration["crm-data-integration"]
+        crm_marketing_automation_consent["crm-marketing-automation-consent"]
+        crm_sales_lead_management["crm-sales-lead-management"]
+        crm_service_case_management["crm-service-case-management"]
         fsm_assets_iot_predictive["fsm-assets-iot-predictive"]
         fsm_contracts_slas_billing["fsm-contracts-slas-billing"]
         fsm_mobile_offline["fsm-mobile-offline"]
@@ -86,6 +94,25 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
       fsm_contracts_slas_billing -->|deepens| fsm_assets_iot_predictive
       fsm_contracts_slas_billing -->|deepens| fsm_scheduling_dispatch
       fsm_contracts_slas_billing -->|deepens| erp_foundations
+      crm_sales_lead_management -->|deepens| crm_foundations
+      crm_sales_lead_management -->|deepens| crm_marketing_automation_consent
+      crm_sales_lead_management -->|deepens| crm_service_case_management
+      crm_sales_lead_management -->|deepens| crm_data_integration
+      crm_sales_lead_management -->|deepens| erp_foundations
+      crm_marketing_automation_consent -->|deepens| crm_foundations
+      crm_marketing_automation_consent -->|deepens| crm_sales_lead_management
+      crm_marketing_automation_consent -->|deepens| crm_service_case_management
+      crm_marketing_automation_consent -->|deepens| crm_data_integration
+      crm_service_case_management -->|deepens| crm_foundations
+      crm_service_case_management -->|deepens| crm_sales_lead_management
+      crm_service_case_management -->|deepens| crm_marketing_automation_consent
+      crm_service_case_management -->|deepens| crm_data_integration
+      crm_service_case_management -->|deepens| fsm_foundations
+      crm_data_integration -->|deepens| crm_foundations
+      crm_data_integration -->|deepens| crm_sales_lead_management
+      crm_data_integration -->|deepens| crm_marketing_automation_consent
+      crm_data_integration -->|deepens| crm_service_case_management
+      crm_data_integration -->|deepens| erp_foundations
     ```
 
 ## Machine-readable exports

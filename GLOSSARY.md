@@ -62,3 +62,23 @@ vendor's canonical usage), cite its source key from `SOURCE_REGISTRY.md`.
 | Condition-based maintenance (CBM) | Maintenance triggered when a monitored parameter crosses a defined threshold — distinct from forecasting. | ifs-apm |
 | Predictive maintenance (PdM) | Maintenance timed by a learned forecast of imminent failure / remaining useful life; materially harder than CBM and data-dependent. | ms-cfs-architecture |
 | Digital twin (device twin) | A synchronised digital representation of a physical asset fed by live telemetry; in FSM most often a narrow IoT device twin (cf. ISO 23247). | iso-23247-1 |
+| Predictive lead scoring | A lead score from a model trained on the tenant's own historical won/lost records, not admin-set point rules; data-hungry, needs a minimum training volume. | ms-d365-predictive-lead-scoring |
+| Lead routing / assignment rule | Rule- or model-driven allocation of a new lead to an owner or queue; typically one active ruleset with a default-owner fallback. | sf-lead-assignment-rules |
+| Forecast category (rollup) | Aggregation of opportunity amounts into buckets (Pipeline, Best Case, Commit, Closed) driven by stage; a "forecast" is the gross rollup of rep-entered opportunities. | sf-collaborative-forecasts |
+| Sales cadence / sequence | A defined, sometimes branched series of outreach steps (call, email, task) sellers work against a prioritised list. | sf-sales-engagement-cadences |
+| Activity capture | Automatic logging of emails/meetings against CRM records; may store data outside the standard reporting model. | sf-einstein-activity-capture |
+| CPQ (configure-price-quote) | Tooling that configures products, applies pricing/discount rules and generates a quote; depth concentrates in premium tiers. | sf-cpq-quotes |
+| Custom object / table | A buyer-defined entity added to model something the standard schema omits; typically tier-gated and capped. | sf-custom-objects |
+| Matching rule vs duplicate rule | A matching rule defines how two records are judged the same; a duplicate rule defines the action on a match (block/warn/allow). | sf-matching-rules |
+| Service-protection / rolling API limit | A platform ceiling on API calls over a moving window (per user/licence/company), returning 429/403 on exhaustion. | sf-api-rolling-limits |
+| iPaaS | Integration Platform as a Service — hosted middleware (MuleSoft, Zapier, Make) connecting the CRM to other systems. | sf-mulesoft |
+| Change Data Capture (CDC) | A near-real-time feed of record changes the CRM publishes so downstream systems sync without polling. | sf-change-data-capture |
+| Customer Data Platform (CDP) | A system that unifies multi-source customer data into a persistent resolved profile (Data Cloud; Customer Insights). | sf-data-cloud |
+| Case (service) | The unit of work in a service desk — a customer question, issue or request tracked from intake to closure with fields, owner, status and a thread. | sf-service-cases |
+| Omnichannel (service) | The promise that intake from email, chat, phone, social and messaging lands in one work queue and one customer context, not per-channel silos. | ms-d365cs-omnichannel |
+| Deflection | Resolving a customer need via self-service or a bot so it never becomes a human-handled contact; the headline metric AI service tooling is sold on. | zendesk-ai-agents |
+| Agent-assist / Copilot | AI that supports a human representative (summaries, reply drafts, knowledge lookup) rather than replacing them. | ms-d365cs-copilot |
+| Autonomous agent (agentic AI) | AI configured to conduct and resolve a customer conversation end-to-end without a human in the loop ("Agentforce"-style). | sf-agentforce |
+| Send gate | The point in a marketing-automation pipeline where the product decides whether a message may lawfully be sent; *native* if it refuses to send without a valid basis by default, *bolted-on* if enforcement is separately enabled. | ms-ci-consent-settings |
+| Preference centre | The self-service page where a contact chooses which marketing purposes they receive, versus a single global unsubscribe. | sf-pardot-pref-pages |
+| Suppression record | Retained data that lets a product *not* re-contact an opted-out person; in tension with erasure, which removes identifying data. | ico-consent |

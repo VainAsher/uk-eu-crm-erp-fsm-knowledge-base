@@ -124,5 +124,61 @@
     "confidence": "Medium",
     "review_due": "2027-07-12",
     "path": "docs/03-fsm/fsm-contracts-slas-billing.md"
+  },
+  {
+    "id": "crm-sales-lead-management",
+    "title": "CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps",
+    "topic": "CRM Sales & Lead Management",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "CRM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/01-crm/crm-sales-lead-management.md"
+  },
+  {
+    "id": "crm-marketing-automation-consent",
+    "title": "CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps",
+    "topic": "CRM Marketing Automation & Consent",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "CRM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/01-crm/crm-marketing-automation-consent.md"
+  },
+  {
+    "id": "crm-service-case-management",
+    "title": "CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps",
+    "topic": "CRM Customer Service & Case Management",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "CRM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/01-crm/crm-service-case-management.md"
+  },
+  {
+    "id": "crm-data-integration",
+    "title": "CRM Data Model, Quality & Integration (UK & EU): Capabilities & Design Gaps",
+    "topic": "CRM Data Model, Quality & Integration",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "CRM",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/01-crm/crm-data-integration.md"
   }
 ]
