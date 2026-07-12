@@ -45,5 +45,11 @@ nav:
       - "CRM Software (UK & EU): Foundations, Capabilities & Design Gaps": 01-crm/crm-foundations.md
       - "ERP Software (UK & EU): Foundations, Capabilities & Design Gaps": 02-erp/erp-foundations.md
       - "Field Service Management Software (UK & EU): Foundations, Capabilities & Design Gaps": 03-fsm/fsm-foundations.md
+  - "Class 2 — Capability deep-dives":
+      - "FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-assets-iot-predictive.md
+      - "FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-contracts-slas-billing.md
+      - "FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-mobile-offline.md
+      - "FSM Scheduling & Dispatch (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-scheduling-dispatch.md
+      - "FSM Work Orders, Parts & Returns (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-work-orders-parts.md
   - "Class 4 — Cross-cutting & market context":
       - "CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape": 04-market/market-uk-eu-landscape.md

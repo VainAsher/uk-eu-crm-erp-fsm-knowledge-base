@@ -1,8 +1,9 @@
 # Project Status
 
 **Last updated:** 2026-07-12
-**Maturity:** Stage 2 of 10 — *Cluster 1 (4 foundations) approved & frozen at
-v1.0.0 (release 0.2.0). FSM depth/gap cluster generating next.*
+**Maturity:** Stage 5 of 10 — *9 documents frozen (4 foundations + 5 FSM depth;
+releases 0.2.0–0.3.0). Standing auto-approve-on-green mandate active. CRM depth
+cluster generating next.*
 
 ## Maturity model
 

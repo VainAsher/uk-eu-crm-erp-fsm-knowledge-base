@@ -42,3 +42,23 @@ vendor's canonical usage), cite its source key from `SOURCE_REGISTRY.md`.
 | Total cost of ownership (TCO) | The multi-year cost of a system — licences plus implementation, integration, administration and change — not the headline subscription alone. | nutshell-salesforce-issues |
 | Data residency vs data sovereignty | Residency is where data is stored; sovereignty is whose law can compel access to it. EU residency does not by itself confer sovereignty. | edpb-schrems2-recs |
 | EU Data Boundary | Microsoft's commitment to store and process specified customer data within the EU/EFTA, a market response to sovereignty demand. | msft-eu-data-boundary |
+| Offline-first | An app that reads/writes a local device store as the normal case and reconciles with the server on connectivity, versus treating offline as a degraded fallback. | ms-d365fs-offline-sync |
+| Sync conflict (FSM mobile) | A divergence between device and server copies of a record edited on both sides before syncing; often resolved by whole-record overwrite rather than field-level merge. | ms-d365fs-offline-sync |
+| Priming (initial sync) | The first full download of the configured offline record set to a device before offline use is reliable; incomplete priming causes blank agenda screens. | salesforce-fsm-offline-parent |
+| Scheduling policy | The named bundle of work rules and service objectives that governs an FSM scheduling run — the ruleset the optimiser consults. | sf-fsm-scheduling-policies |
+| Work rule (scheduling constraint) | A hard, pass/fail filter eliminating resources ineligible for a service appointment (skill, territory, availability, time window). | sf-fsm-work-rules |
+| Service objective (optimisation goal) | A weighted, soft scoring criterion applied to eligible candidates (minimise travel, ASAP, minimise overtime, preferred resource). | sf-fsm-service-objectives |
+| Engine effort level | An FSM optimisation setting trading solution quality against computation time per scheduling run. | ms-rso-configuration |
+| In-day / single-resource optimisation | A narrower re-optimisation pass over today's remaining bookings or one technician's day, used to absorb cancellations/disruption. | ms-rso-schedule-optimization |
+| Line status (estimated / allocated / used) | The state of a product line on a work order; *allocated* reserves stock without deducting it, *used* deducts it from the resource's warehouse. | ms-d365fs-inventory-overview |
+| Inventory journal | Append-only ledger entry written on every stock change (allocation, use, receipt, adjustment, transfer, RMA receipt); the FSM→ERP integration hook. | ms-d365fs-inventory-overview |
+| RMA (Return Merchandise Authorization) | The record authorising a return (what may be returned, price, action), finalised by an RMA receipt that adjusts inventory and assets. | ms-d365fs-inventory-overview |
+| First-time fix (FTF) | Completing a job on the first visit; in the parts context, its dependence on the correct part being on the van. | — |
+| Entitlement | Record of the service a customer is contractually owed (coverage, hours, SLA tier), checked and ideally decremented against work. | sf-entitlements-milestones |
+| Not-to-exceed (NTE) | A pre-approved ceiling on the price/cost of a work order above which special approval is required. | ms-d365fs-nte |
+| Contract-to-cash | The path from signed contract and entitlements, through delivered work, to a raised, compliant invoice posted in finance. | ms-d365fs-agreements-overview |
+| Outcome-based (servitization) billing | Charging for a guaranteed result (uptime, output) rather than time, materials or a fixed fee. | ifs-outcome-based-paas |
+| Install base | The population of deployed assets with configuration, location and service history; the record against which field service is planned. | servicemax-asset360 |
+| Condition-based maintenance (CBM) | Maintenance triggered when a monitored parameter crosses a defined threshold — distinct from forecasting. | ifs-apm |
+| Predictive maintenance (PdM) | Maintenance timed by a learned forecast of imminent failure / remaining useful life; materially harder than CBM and data-dependent. | ms-cfs-architecture |
+| Digital twin (device twin) | A synchronised digital representation of a physical asset fed by live telemetry; in FSM most often a narrow IoT device twin (cf. ISO 23247). | iso-23247-1 |

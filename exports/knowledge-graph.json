@@ -79,6 +79,117 @@
         "erp-foundations",
         "fsm-foundations"
       ]
+    },
+    {
+      "id": "fsm-scheduling-dispatch",
+      "title": "FSM Scheduling & Dispatch (UK & EU): Capabilities & Design Gaps",
+      "topic": "FSM Scheduling & Dispatch",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/03-fsm/fsm-scheduling-dispatch.md",
+      "category": "FSM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "fsm-foundations",
+        "fsm-mobile-offline",
+        "fsm-work-orders-parts",
+        "fsm-assets-iot-predictive",
+        "fsm-contracts-slas-billing"
+      ]
+    },
+    {
+      "id": "fsm-mobile-offline",
+      "title": "FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps",
+      "topic": "FSM Mobile Experience & Offline",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/03-fsm/fsm-mobile-offline.md",
+      "category": "FSM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "fsm-foundations",
+        "fsm-scheduling-dispatch",
+        "fsm-work-orders-parts",
+        "fsm-assets-iot-predictive",
+        "fsm-contracts-slas-billing"
+      ]
+    },
+    {
+      "id": "fsm-work-orders-parts",
+      "title": "FSM Work Orders, Parts & Returns (UK & EU): Capabilities & Design Gaps",
+      "topic": "FSM Work Orders, Parts & Returns",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/03-fsm/fsm-work-orders-parts.md",
+      "category": "FSM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "fsm-foundations",
+        "fsm-scheduling-dispatch",
+        "fsm-mobile-offline",
+        "fsm-assets-iot-predictive",
+        "fsm-contracts-slas-billing",
+        "erp-foundations"
+      ]
+    },
+    {
+      "id": "fsm-assets-iot-predictive",
+      "title": "FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps",
+      "topic": "FSM Assets, IoT & Predictive Service",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Low",
+      "path": "docs/03-fsm/fsm-assets-iot-predictive.md",
+      "category": "FSM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "fsm-foundations",
+        "fsm-scheduling-dispatch",
+        "fsm-mobile-offline",
+        "fsm-work-orders-parts",
+        "fsm-contracts-slas-billing"
+      ]
+    },
+    {
+      "id": "fsm-contracts-slas-billing",
+      "title": "FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps",
+      "topic": "FSM Contracts, SLAs & Billing",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/03-fsm/fsm-contracts-slas-billing.md",
+      "category": "FSM",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "fsm-foundations",
+        "fsm-scheduling-dispatch",
+        "fsm-work-orders-parts",
+        "fsm-assets-iot-predictive",
+        "erp-foundations"
+      ]
     }
   ],
   "edges": [
@@ -152,6 +263,162 @@
       "from": "market-uk-eu-landscape",
       "to": "fsm-foundations",
       "rel": "provides market context for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-scheduling-dispatch",
+      "to": "fsm-foundations",
+      "rel": "deepens; feeds schedule to; assigns demand from; schedules triggers from; constrained by SLA clock of",
+      "target": "known"
+    },
+    {
+      "from": "fsm-scheduling-dispatch",
+      "to": "fsm-mobile-offline",
+      "rel": "deepens; feeds schedule to; assigns demand from; schedules triggers from; constrained by SLA clock of",
+      "target": "known"
+    },
+    {
+      "from": "fsm-scheduling-dispatch",
+      "to": "fsm-work-orders-parts",
+      "rel": "deepens; feeds schedule to; assigns demand from; schedules triggers from; constrained by SLA clock of",
+      "target": "known"
+    },
+    {
+      "from": "fsm-scheduling-dispatch",
+      "to": "fsm-assets-iot-predictive",
+      "rel": "deepens; feeds schedule to; assigns demand from; schedules triggers from; constrained by SLA clock of",
+      "target": "known"
+    },
+    {
+      "from": "fsm-scheduling-dispatch",
+      "to": "fsm-contracts-slas-billing",
+      "rel": "deepens; feeds schedule to; assigns demand from; schedules triggers from; constrained by SLA clock of",
+      "target": "known"
+    },
+    {
+      "from": "fsm-mobile-offline",
+      "to": "fsm-foundations",
+      "rel": "deepens; surfaces edit conflicts from; records consumption/returns for; captures asset data for; captures reports/signatures for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-mobile-offline",
+      "to": "fsm-scheduling-dispatch",
+      "rel": "deepens; surfaces edit conflicts from; records consumption/returns for; captures asset data for; captures reports/signatures for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-mobile-offline",
+      "to": "fsm-work-orders-parts",
+      "rel": "deepens; surfaces edit conflicts from; records consumption/returns for; captures asset data for; captures reports/signatures for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-mobile-offline",
+      "to": "fsm-assets-iot-predictive",
+      "rel": "deepens; surfaces edit conflicts from; records consumption/returns for; captures asset data for; captures reports/signatures for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-mobile-offline",
+      "to": "fsm-contracts-slas-billing",
+      "rel": "deepens; surfaces edit conflicts from; records consumption/returns for; captures asset data for; captures reports/signatures for",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "fsm-foundations",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "fsm-scheduling-dispatch",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "fsm-mobile-offline",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "fsm-assets-iot-predictive",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "fsm-contracts-slas-billing",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-work-orders-parts",
+      "to": "erp-foundations",
+      "rel": "deepens; depends on booking mechanics of; records consumption via; updates service history of; supplies parts/warranty data to; hands off inventory/finance to",
+      "target": "known"
+    },
+    {
+      "from": "fsm-assets-iot-predictive",
+      "to": "fsm-foundations",
+      "rel": "deepens; feeds work orders into; triggers scheduling in; surfaces telemetry in; enables outcome/uptime contracts in",
+      "target": "known"
+    },
+    {
+      "from": "fsm-assets-iot-predictive",
+      "to": "fsm-work-orders-parts",
+      "rel": "deepens; feeds work orders into; triggers scheduling in; surfaces telemetry in; enables outcome/uptime contracts in",
+      "target": "known"
+    },
+    {
+      "from": "fsm-assets-iot-predictive",
+      "to": "fsm-scheduling-dispatch",
+      "rel": "deepens; feeds work orders into; triggers scheduling in; surfaces telemetry in; enables outcome/uptime contracts in",
+      "target": "known"
+    },
+    {
+      "from": "fsm-assets-iot-predictive",
+      "to": "fsm-mobile-offline",
+      "rel": "deepens; feeds work orders into; triggers scheduling in; surfaces telemetry in; enables outcome/uptime contracts in",
+      "target": "known"
+    },
+    {
+      "from": "fsm-assets-iot-predictive",
+      "to": "fsm-contracts-slas-billing",
+      "rel": "deepens; feeds work orders into; triggers scheduling in; surfaces telemetry in; enables outcome/uptime contracts in",
+      "target": "known"
+    },
+    {
+      "from": "fsm-contracts-slas-billing",
+      "to": "fsm-foundations",
+      "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
+      "target": "known"
+    },
+    {
+      "from": "fsm-contracts-slas-billing",
+      "to": "fsm-work-orders-parts",
+      "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
+      "target": "known"
+    },
+    {
+      "from": "fsm-contracts-slas-billing",
+      "to": "fsm-assets-iot-predictive",
+      "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
+      "target": "known"
+    },
+    {
+      "from": "fsm-contracts-slas-billing",
+      "to": "fsm-scheduling-dispatch",
+      "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
+      "target": "known"
+    },
+    {
+      "from": "fsm-contracts-slas-billing",
+      "to": "erp-foundations",
+      "rel": "deepens; consumes entitlements from; prices uptime from; generates visits into; bills through",
       "target": "known"
     }
   ]

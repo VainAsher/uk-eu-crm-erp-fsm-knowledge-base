@@ -6,7 +6,22 @@ date-based releases (see `RELEASE_HISTORY.md`).
 
 ## [Unreleased]
 
-*Cluster 1 frozen. Next: FSM depth/gap sub-topics.*
+*Cluster 2 frozen. Standing auto-approve-on-green mandate active. Next: CRM depth.*
+
+## [0.3.0] — 2026-07-12
+
+### Added (Cluster 2 — FSM depth/gap; auto-approved on green QA per standing mandate)
+
+- `docs/03-fsm/fsm-scheduling-dispatch.md` — optimisation at mechanism level (filter-then-score, batch vs in-day, engine effort, dispatcher-override concurrency). Medium.
+- `docs/03-fsm/fsm-mobile-offline.md` — offline conflicts resolve table-level not field-level; technician overwrites dispatcher by default (MS own docs). Medium.
+- `docs/03-fsm/fsm-work-orders-parts.md` — van-stock accuracy, RMA friction, FSM↔ERP inventory-journal seam. Medium.
+- `docs/03-fsm/fsm-assets-iot-predictive.md` — capability High but ROI/value **Low** (no independent large-sample field evidence); rated by weakest decision-critical layer. Low.
+- `docs/03-fsm/fsm-contracts-slas-billing.md` — contract-to-cash seam, NTE/price-list, servitization-billing immaturity. Medium.
+
+### Changed
+
+- `MASTER_INDEX`, `GLOSSARY` (+21 terms), `SOURCE_REGISTRY` (glossary-referenced + shared FSM sources) merged; exports + site regenerated.
+- Operating change: user granted a standing mandate to auto-approve clusters passing the full QA suite, pausing only for gate failures or unverifiable core claims.
 
 ## [0.2.0] — 2026-07-12
 

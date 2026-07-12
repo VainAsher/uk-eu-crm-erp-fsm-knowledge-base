@@ -4,6 +4,13 @@ graph LR
     erp_foundations["erp-foundations"]
     fsm_foundations["fsm-foundations"]
   end
+  subgraph Tier2["Tier 2"]
+    fsm_assets_iot_predictive["fsm-assets-iot-predictive"]
+    fsm_contracts_slas_billing["fsm-contracts-slas-billing"]
+    fsm_mobile_offline["fsm-mobile-offline"]
+    fsm_scheduling_dispatch["fsm-scheduling-dispatch"]
+    fsm_work_orders_parts["fsm-work-orders-parts"]
+  end
   subgraph Tier4["Tier 4"]
     market_uk_eu_landscape["market-uk-eu-landscape"]
   end
@@ -19,3 +26,29 @@ graph LR
   market_uk_eu_landscape -->|provides market context | crm_foundations
   market_uk_eu_landscape -->|provides market context | erp_foundations
   market_uk_eu_landscape -->|provides market context | fsm_foundations
+  fsm_scheduling_dispatch -->|deepens| fsm_foundations
+  fsm_scheduling_dispatch -->|deepens| fsm_mobile_offline
+  fsm_scheduling_dispatch -->|deepens| fsm_work_orders_parts
+  fsm_scheduling_dispatch -->|deepens| fsm_assets_iot_predictive
+  fsm_scheduling_dispatch -->|deepens| fsm_contracts_slas_billing
+  fsm_mobile_offline -->|deepens| fsm_foundations
+  fsm_mobile_offline -->|deepens| fsm_scheduling_dispatch
+  fsm_mobile_offline -->|deepens| fsm_work_orders_parts
+  fsm_mobile_offline -->|deepens| fsm_assets_iot_predictive
+  fsm_mobile_offline -->|deepens| fsm_contracts_slas_billing
+  fsm_work_orders_parts -->|deepens| fsm_foundations
+  fsm_work_orders_parts -->|deepens| fsm_scheduling_dispatch
+  fsm_work_orders_parts -->|deepens| fsm_mobile_offline
+  fsm_work_orders_parts -->|deepens| fsm_assets_iot_predictive
+  fsm_work_orders_parts -->|deepens| fsm_contracts_slas_billing
+  fsm_work_orders_parts -->|deepens| erp_foundations
+  fsm_assets_iot_predictive -->|deepens| fsm_foundations
+  fsm_assets_iot_predictive -->|deepens| fsm_work_orders_parts
+  fsm_assets_iot_predictive -->|deepens| fsm_scheduling_dispatch
+  fsm_assets_iot_predictive -->|deepens| fsm_mobile_offline
+  fsm_assets_iot_predictive -->|deepens| fsm_contracts_slas_billing
+  fsm_contracts_slas_billing -->|deepens| fsm_foundations
+  fsm_contracts_slas_billing -->|deepens| fsm_work_orders_parts
+  fsm_contracts_slas_billing -->|deepens| fsm_assets_iot_predictive
+  fsm_contracts_slas_billing -->|deepens| fsm_scheduling_dispatch
+  fsm_contracts_slas_billing -->|deepens| erp_foundations

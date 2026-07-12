@@ -60,3 +60,18 @@ are stable; reuse an existing key rather than minting a duplicate.
 | edpb-schrems2-recs | Recommendations 01/2020 on measures that supplement transfer tools | Primary | EDPB | https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en |
 | mdf-europe-cloud-erp | Europe Cloud ERP Market Size, Share & Growth | Analyst | MarketDataForecast | https://www.marketdataforecast.com/market-reports/europe-cloud-erp-market |
 | nutshell-salesforce-issues | Salesforce issues: TCO analysis | Practitioner | Nutshell | https://www.nutshell.com/nutshell-vs-salesforce/salesforce-issues |
+| ms-d365fs-offline-sync | Configure offline data synchronization (conflict detection) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/mobile/offline-data-sync |
+| sf-fsm-scheduling-policies | Create and Manage Field Service Scheduling Policies | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.pfs_scheduling.htm&language=en_US&type=5 |
+| sf-fsm-work-rules | Create and Manage Field Service Work Rules | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sf.pfs_optimization_theory_work_rules.htm&language=en_US&type=5 |
+| sf-fsm-service-objectives | Create and Manage Field Service Objectives | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=sf.pfs_optimization_theory_service_objectives.htm&language=en_US&type=5 |
+| ms-rso-configuration | Configure Resource Scheduling Optimization | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/rso-configuration |
+| ms-rso-schedule-optimization | Create optimization schedules in RSO | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/rso-schedule-optimization |
+| ms-d365fs-inventory-overview | Overview of inventory, purchasing, and returns (D365 Field Service) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/inventory-purchasing-returns-overview |
+| sf-entitlements-milestones | Set Up Entitlements and Milestones | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=service.entitlements_milestones_parent.htm&type=5 |
+| ms-d365fs-nte | Not-to-exceed values on work orders | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/work-order-not-to-exceed |
+| ms-d365fs-agreements-overview | Customer agreements overview (D365 Field Service) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/agreements-overview |
+| ifs-outcome-based-paas | The shift to Outcome-Based Selling and Product-as-a-Service | Further | IFS | https://blog.ifs.com/the-shift-to-outcome-based-selling-and-product-as-a-service-paas/ |
+| servicemax-asset360 | ServiceMax Asset 360 for Salesforce | Primary | PTC | https://www.ptc.com/en/products/servicemax/asset-360 |
+| ms-cfs-architecture | How Connected Field Service with IoT Hub works | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/field-service/connected-field-service-architecture |
+| ifs-apm | Asset Performance Management (IFS Cloud EAM) | Primary | IFS | https://www.ifs.com/en/products/alm/eam/ifs-cloud-eam/asset-performance-management |
+| iso-23247-1 | ISO 23247-1:2021 — Digital twin framework for manufacturing | Primary | ISO | https://www.iso.org/standard/75066.html |
