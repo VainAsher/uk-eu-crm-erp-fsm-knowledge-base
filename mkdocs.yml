@@ -50,6 +50,10 @@ nav:
       - "CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps": 01-crm/crm-marketing-automation-consent.md
       - "CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps": 01-crm/crm-sales-lead-management.md
       - "CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps": 01-crm/crm-service-case-management.md
+      - "ERP Finance & Financial Close (UK & EU): Capabilities & Design Gaps": 02-erp/erp-finance-close.md
+      - "ERP HR & Payroll (UK & EU): Capabilities & Design Gaps": 02-erp/erp-hr-payroll.md
+      - "ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap": 02-erp/erp-implementation-tco.md
+      - "ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps": 02-erp/erp-inventory-supply-chain.md
       - "FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-assets-iot-predictive.md
       - "FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-contracts-slas-billing.md
       - "FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-mobile-offline.md

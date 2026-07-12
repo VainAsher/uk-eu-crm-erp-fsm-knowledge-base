@@ -180,5 +180,61 @@
     "confidence": "Medium",
     "review_due": "2027-07-12",
     "path": "docs/01-crm/crm-data-integration.md"
+  },
+  {
+    "id": "erp-finance-close",
+    "title": "ERP Finance & Financial Close (UK & EU): Capabilities & Design Gaps",
+    "topic": "ERP Finance & Financial Close",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "ERP",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/02-erp/erp-finance-close.md"
+  },
+  {
+    "id": "erp-inventory-supply-chain",
+    "title": "ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps",
+    "topic": "ERP Inventory & Supply Chain",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "ERP",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/02-erp/erp-inventory-supply-chain.md"
+  },
+  {
+    "id": "erp-hr-payroll",
+    "title": "ERP HR & Payroll (UK & EU): Capabilities & Design Gaps",
+    "topic": "ERP HR & Payroll (UK/EU)",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "capability-deep-dive",
+    "category": "ERP",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/02-erp/erp-hr-payroll.md"
+  },
+  {
+    "id": "erp-implementation-tco",
+    "title": "ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap",
+    "topic": "ERP Implementation, Cost & Failure Risk",
+    "tier": "2",
+    "market": "UK, EU",
+    "document_type": "gap-analysis",
+    "category": "ERP",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-12",
+    "path": "docs/02-erp/erp-implementation-tco.md"
   }
 ]

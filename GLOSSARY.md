@@ -82,3 +82,30 @@ vendor's canonical usage), cite its source key from `SOURCE_REGISTRY.md`.
 | Send gate | The point in a marketing-automation pipeline where the product decides whether a message may lawfully be sent; *native* if it refuses to send without a valid basis by default, *bolted-on* if enforcement is separately enabled. | ms-ci-consent-settings |
 | Preference centre | The self-service page where a contact chooses which marketing purposes they receive, versus a single global unsubscribe. | sf-pardot-pref-pages |
 | Suppression record | Retained data that lets a product *not* re-contact an opted-out person; in tension with erasure, which removes identifying data. | ico-consent |
+| Perpetual inventory | An inventory record continuously updated by each receipt, issue and adjustment so on-hand quantity and value are always current; contrasts with periodic stocktake-only accounting. | design-details-costing-methods |
+| Costing / valuation method (FIFO / standard / average) | The rule valuing stock decreases: FIFO (oldest cost first), standard (fixed baseline + variances), average/moving-average (rolling weighted average). | design-details-costing-methods |
+| MRP (Material Requirements Planning) | Calculation netting gross demand (orders, forecasts, BoM-dependent demand) against supply (on-hand, on-order), generating lead-time-offset planned orders. | sap-mrp-pp |
+| Reorder point / reordering rule | A min/max threshold that triggers a replenishment order — restocking logic distinct from statistical forecasting. | odoo-reordering-rules |
+| Tracking dimension (batch / serial) | An inventory dimension that, once enabled per item, tracks that item by lot or unit through receipt, storage, issue and return. | d365scm-tracked-components |
+| EORI number | Economic Operators Registration and Identification number (GB- or XI-prefixed) required to move goods into/out of the UK customs territory. | govuk-eori |
+| Intrastat | EU statistical declaration of intra-EU goods movements above set thresholds; for GB traders now applies only to Northern Ireland↔EU movements post-Brexit. | hmrc-notice60-intrastat |
+| GTIN (Global Trade Item Number) | GS1's globally unique item identifier encoded in retail/trade barcodes, linking a physical item to its data record and enabling traceability. | gs1uk-gtin |
+| Bullwhip effect | Amplification of demand variability up a supply chain, driven by batching, lead-time and forecasting behaviour; a design pressure against rigid MRP. | sloan-bullwhip |
+| HCM (Human Capital Management) | System of record for people data (records, org structure, absence, benefits), distinct from the payroll calculation engine. | ms-d365hr-payroll-api |
+| Gross-to-net | Payroll calculation turning gross pay into net pay via tax, NI, pension and other deductions. | govuk-running-payroll |
+| FPS (Full Payment Submission) | RTI return sent to HMRC on or before payday reporting pay/deductions for each employee. | govuk-running-payroll |
+| EPS (Employer Payment Summary) | RTI return for adjustments HMRC cannot derive from the FPS (statutory-pay recoveries, no-payment periods). | govuk-running-payroll |
+| Auto-enrolment | Legal duty to automatically enrol eligible jobholders into a qualifying workplace pension and contribute. | tpr-employers |
+| Payroll integration (vs native payroll) | An HCM suite passing employee/pay data to a separate payroll engine rather than computing net pay itself. | ms-d365hr-payroll-api |
+| Cost of realisation | Total spend/effort to turn licensed ERP capability into a working, adopted system (services, migration, integration, customisation, change, upgrade tail) — distinct from the licence fee. | rand-erp-cost |
+| Licence-to-services multiple | Ratio of implementation-services cost to first-year software licence/subscription; rule of thumb 1–3×. | rand-erp-cost |
+| Clean core | SAP's principle of keeping the standard core free of unsupported modifications so upgrades stay low-cost/low-risk; extensions live in sanctioned layers. | sap-clean-core |
+| Upgrade debt | Accumulated future cost of re-testing/re-working customisations at every release, created by modifying the core. | sap-clean-core |
+| Big-bang go-live | Switching the whole organisation to the new ERP at once, versus phased or parallel-run rollout. | cio-hershey |
+| Systems integrator (SI) | Third-party consultancy that implements the ERP; in the UK/EU the partner ecosystem, not the vendor, does most realisation work. | rand-erp-cost |
+| Record-to-report (R2R) | End-to-end finance process from posting transactions, through reconciliation and adjustment, to consolidated management and statutory reporting. | oracle-fusion-fcc |
+| Financial close (period close) | Periodic finalising of the books — locking sub-ledgers, reconciling, posting adjustments, running intercompany/consolidation, producing reportable results. | ns-period-close-checklist |
+| Account reconciliation | Control tying a GL balance to an independent source and evidencing it; distinct from bank-statement matching. | oracle-account-reconciliation |
+| Close checklist / task management | A governed, dependency-aware list of close tasks with owners, due dates and status. | ms-d365-period-close-workspace |
+| Financial close management (FCM) | Software category automating reconciliation, close tasks and consolidation on top of or beside the ERP ledger. | blackline-fcm |
+| SAF-T (Standard Audit File for Tax) | OECD-defined XML schema for handing accounting data to a tax authority/auditor; scope varies by EU member state. | oecd-saf-t |

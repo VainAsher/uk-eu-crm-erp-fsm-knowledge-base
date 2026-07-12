@@ -54,6 +54,8 @@ BOT_BLOCK_HOSTS = {
     "trustradius.com",
     "www.sap.com",
     "help.sap.com",
+    "www.unit4.com",
+    "unit4.com",
 }
 
 DEFAULT_PATHS = [

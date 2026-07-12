@@ -3,7 +3,7 @@
 Catalogue of all knowledge-base documents. Updated by the orchestrator after
 every approved document.
 
-**Last updated:** 2026-07-12 — Cluster 3 (4 CRM depth docs) approved & frozen at v1.0.0 (release 0.4.0). **13 documents.**
+**Last updated:** 2026-07-12 — Cluster 4 (4 ERP depth docs) approved & frozen at v1.0.0 (release 0.5.0). **17 documents.**
 
 ## Legend
 
@@ -28,6 +28,10 @@ Category: `CRM` · `ERP` · `FSM` · `Cross-cutting` · `Market`
 | crm-marketing-automation-consent | CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps | CRM Marketing Automation & Consent | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-marketing-automation-consent.md` |
 | crm-service-case-management | CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps | CRM Customer Service & Case Management | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-service-case-management.md` |
 | crm-data-integration | CRM Data Model, Quality & Integration (UK & EU): Capabilities & Design Gaps | CRM Data Model, Quality & Integration | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/01-crm/crm-data-integration.md` |
+| erp-finance-close | ERP Finance & Financial Close (UK & EU): Capabilities & Design Gaps | ERP Finance & Financial Close | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-finance-close.md` |
+| erp-inventory-supply-chain | ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps | ERP Inventory & Supply Chain | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-inventory-supply-chain.md` |
+| erp-hr-payroll | ERP HR & Payroll (UK & EU): Capabilities & Design Gaps | ERP HR & Payroll (UK/EU) | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-hr-payroll.md` |
+| erp-implementation-tco | ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap | ERP Implementation, Cost & Failure Risk | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-implementation-tco.md` |
 
 ## Topic coverage
 
@@ -49,7 +53,10 @@ sub-topics beneath each category.
 | CRM marketing automation & consent | CRM | ✅ `crm-marketing-automation-consent` (v1.0.0) |
 | CRM customer service & case management | CRM | ✅ `crm-service-case-management` (v1.0.0) |
 | CRM data model, quality & integration | CRM | ✅ `crm-data-integration` (v1.0.0) |
-| ERP finance, inventory, HR/payroll | ERP | depth — planned |
+| ERP finance & financial close | ERP | ✅ `erp-finance-close` (v1.0.0) |
+| ERP inventory & supply chain | ERP | ✅ `erp-inventory-supply-chain` (v1.0.0) |
+| ERP HR & payroll (UK/EU) | ERP | ✅ `erp-hr-payroll` (v1.0.0) |
+| ERP implementation, cost & failure risk | ERP | ✅ `erp-implementation-tco` (v1.0.0) |
 | Integration & platform architecture | Cross-cutting | planned |
 | Data protection, residency & compliance | Cross-cutting | planned |
 | AI & automation in CRM/ERP/FSM | Cross-cutting | planned |
@@ -71,3 +78,7 @@ sub-topics beneath each category.
 - `crm-marketing-automation-consent` → *deepens* → `crm-foundations`; *exchanges scoring/consent with* → `crm-sales-lead-management`; *shares consent model with* → `crm-service-case-management`; *depends on erasure/reconciliation architecture of* → `crm-data-integration`
 - `crm-service-case-management` → *deepens* → `crm-foundations`; *shares account/contact model with* → `crm-sales-lead-management`; *shares consent/preference model with* → `crm-marketing-automation-consent`; *depends on single-customer-view of* → `crm-data-integration`; *bounded by field dispatch of* → `fsm-foundations`
 - `crm-data-integration` → *deepens* → `crm-foundations`; *supplies data model/dedupe to* → `crm-sales-lead-management`; *provides record accuracy/consent-data model for* → `crm-marketing-automation-consent`; *governs data quality for* → `crm-service-case-management`; *syncs master data with* → `erp-foundations`
+- `erp-finance-close` → *deepens* → `erp-foundations`; *shares finance core with* → `erp-inventory-supply-chain`; *reconciles payroll postings from* → `erp-hr-payroll`; *priced/scoped by* → `erp-implementation-tco`; *receives AR/customer master data from* → `crm-foundations`
+- `erp-inventory-supply-chain` → *deepens* → `erp-foundations`; *posts valuation/costing into* → `erp-finance-close`; *sibling of* → `erp-hr-payroll`; *whose realisation cost is analysed in* → `erp-implementation-tco`; *shares inventory-accuracy seam with* → `fsm-work-orders-parts`
+- `erp-hr-payroll` → *deepens* → `erp-foundations`; *posts labour cost/liabilities into* → `erp-finance-close`; *sibling of* → `erp-inventory-supply-chain`; *adds statutory/integration burden to* → `erp-implementation-tco`
+- `erp-implementation-tco` → *deepens* → `erp-foundations`; *situated within* → `market-uk-eu-landscape`; *scopes failure risk for* → `erp-finance-close`, `erp-inventory-supply-chain`, `erp-hr-payroll`

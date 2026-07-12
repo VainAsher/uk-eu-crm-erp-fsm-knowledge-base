@@ -94,3 +94,23 @@ are stable; reuse an existing key rather than minting a duplicate.
 | zendesk-ai-agents | AI agents / Zendesk AI | Primary | Zendesk | https://www.zendesk.com/service/ai/ |
 | ms-ci-consent-settings | Consent management overview (real-time marketing compliance settings) | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-compliance-settings |
 | sf-pardot-pref-pages | Considerations for Using Email Preference Pages (Account Engagement) | Primary | Salesforce | https://help.salesforce.com/s/articleView?id=mktg.pardot_emails_preference_center_considerations.htm&type=5 |
+| design-details-costing-methods | Business Central: Design Details — Costing Methods | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-costing-methods |
+| sap-mrp-pp | Material Requirements Planning (PP-MRP) | Primary | SAP | https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/fe39e10a9a864a8f8dc9537704f0fa13/a084b853dcfcb44ce10000000a174cb4.html |
+| odoo-reordering-rules | Odoo 17.0: Reordering rules | Primary | Odoo | https://www.odoo.com/documentation/17.0/applications/inventory_and_mrp/inventory/product_management/product_replenishment/reordering_rules.html |
+| d365scm-tracked-components | D365 SCM: Register and track batch/serial numbers | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/supply-chain/production-control/tracked-components |
+| govuk-eori | Get an EORI number | Primary | GOV.UK / HMRC | https://www.gov.uk/eori |
+| hmrc-notice60-intrastat | Notice 60: Intrastat general guide | Primary | HMRC (uktradeinfo) | https://www.uktradeinfo.com/intrastat/notice-60-intrastat-general-guide/ |
+| gs1uk-gtin | Barcode numbers and GTINs | Primary | GS1 UK | https://www.gs1uk.org/standards-services/start-with-the-essentials/gtins-and-barcodes |
+| sloan-bullwhip | The Bullwhip Effect in Supply Chains | Academic | MIT Sloan Management Review | https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains/ |
+| tpr-employers | Employers (automatic-enrolment duties) | Primary | The Pensions Regulator | https://www.thepensionsregulator.gov.uk/en/employers |
+| ms-d365hr-payroll-api | D365 Human Resources: Payroll integration API introduction | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/human-resources/hr-admin-integration-payroll-api-introduction |
+| rand-erp-cost | How much does ERP cost? (implementation-to-licence ratios) | Practitioner | Rand Group | https://www.randgroup.com/insights/services/evaluation-selection/how-much-does-erp-cost-pricing-implementation-and-hidden-costs-explained/ |
+| sap-clean-core | Clean Core (concept & guidance) | Primary | SAP | https://help.sap.com/docs/clean-core |
+| cio-hershey | Supply Chain Management: Hershey's Bittersweet Lesson | Practitioner | CIO | https://www.cio.com/article/270245/supply-chain-management-supply-chain-hershey-s-bittersweet-lesson.html |
+| oracle-netsuite-multibook-using | NetSuite: Using Multi-Book Accounting | Primary | Oracle | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_3831569045.html |
+| oracle-fusion-fcc | Financial Consolidation and Close (Oracle Cloud EPM) | Primary | Oracle | https://www.oracle.com/performance-management/financial-consolidation-close/ |
+| ns-period-close-checklist | NetSuite: Using the Period Close Checklist | Primary | Oracle | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1455781.html |
+| oracle-account-reconciliation | Account Reconciliation (Oracle Cloud EPM) | Primary | Oracle | https://www.oracle.com/performance-management/account-reconciliation/ |
+| ms-d365-period-close-workspace | D365 Finance: Financial period close workspace | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace |
+| blackline-fcm | Financial Close Management | Analyst | BlackLine | https://www.blackline.com/solutions/financial-close-management/ |
+| oecd-saf-t | Guidance for the Standard Audit File — Tax, v2.0 | Primary | OECD | https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/cc/ccd3b76ffdaf3c1f3e185a390dba41be2876b0e826925278bbb3e62ad37442bf.pdf |

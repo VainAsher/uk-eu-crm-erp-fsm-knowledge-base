@@ -5,9 +5,9 @@
 
 Evidence-based, source-cited analysis of CRM, ERP and Field Service Management software in the UK & EU market — capabilities and design gaps.
 
-**13 documents** across **13 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
+**17 documents** across **17 topics** — every factual claim carries a citation to a vendor or authoritative source, assessed gaps are labelled and confidence-rated, and links, citations and structure are checked automatically in CI.
 
-*Confidence: 0 High · 12 Medium · 1 Low.*  *Market: UK, EU 13.*
+*Confidence: 0 High · 16 Medium · 1 Low.*  *Market: UK, EU 17.*
 
 ## Class 1 — Category foundations (CRM / ERP / FSM)
 
@@ -21,6 +21,10 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
 - [CRM Marketing Automation & Consent (UK & EU): Capabilities & Design Gaps](01-crm/crm-marketing-automation-consent.md) — *CRM Marketing Automation & Consent* (UK, EU)
 - [CRM Sales & Lead Management (UK & EU): Capabilities & Design Gaps](01-crm/crm-sales-lead-management.md) — *CRM Sales & Lead Management* (UK, EU)
 - [CRM Customer Service & Case Management (UK & EU): Capabilities & Design Gaps](01-crm/crm-service-case-management.md) — *CRM Customer Service & Case Management* (UK, EU)
+- [ERP Finance & Financial Close (UK & EU): Capabilities & Design Gaps](02-erp/erp-finance-close.md) — *ERP Finance & Financial Close* (UK, EU)
+- [ERP HR & Payroll (UK & EU): Capabilities & Design Gaps](02-erp/erp-hr-payroll.md) — *ERP HR & Payroll (UK/EU)* (UK, EU)
+- [ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap](02-erp/erp-implementation-tco.md) — *ERP Implementation, Cost & Failure Risk* (UK, EU)
+- [ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps](02-erp/erp-inventory-supply-chain.md) — *ERP Inventory & Supply Chain* (UK, EU)
 - [FSM Assets, IoT & Predictive Service (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-assets-iot-predictive.md) — *FSM Assets, IoT & Predictive Service* (UK, EU)
 - [FSM Contracts, SLAs & Billing (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-contracts-slas-billing.md) — *FSM Contracts, SLAs & Billing* (UK, EU)
 - [FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps](03-fsm/fsm-mobile-offline.md) — *FSM Mobile Experience & Offline* (UK, EU)
@@ -47,6 +51,10 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
         crm_marketing_automation_consent["crm-marketing-automation-consent"]
         crm_sales_lead_management["crm-sales-lead-management"]
         crm_service_case_management["crm-service-case-management"]
+        erp_finance_close["erp-finance-close"]
+        erp_hr_payroll["erp-hr-payroll"]
+        erp_implementation_tco["erp-implementation-tco"]
+        erp_inventory_supply_chain["erp-inventory-supply-chain"]
         fsm_assets_iot_predictive["fsm-assets-iot-predictive"]
         fsm_contracts_slas_billing["fsm-contracts-slas-billing"]
         fsm_mobile_offline["fsm-mobile-offline"]
@@ -113,6 +121,25 @@ Evidence-based, source-cited analysis of CRM, ERP and Field Service Management s
       crm_data_integration -->|deepens| crm_marketing_automation_consent
       crm_data_integration -->|deepens| crm_service_case_management
       crm_data_integration -->|deepens| erp_foundations
+      erp_finance_close -->|deepens| erp_foundations
+      erp_finance_close -->|deepens| erp_inventory_supply_chain
+      erp_finance_close -->|deepens| erp_hr_payroll
+      erp_finance_close -->|deepens| erp_implementation_tco
+      erp_finance_close -->|deepens| crm_foundations
+      erp_inventory_supply_chain -->|deepens| erp_foundations
+      erp_inventory_supply_chain -->|deepens| erp_finance_close
+      erp_inventory_supply_chain -->|deepens| erp_hr_payroll
+      erp_inventory_supply_chain -->|deepens| erp_implementation_tco
+      erp_inventory_supply_chain -->|deepens| fsm_work_orders_parts
+      erp_hr_payroll -->|deepens| erp_foundations
+      erp_hr_payroll -->|deepens| erp_finance_close
+      erp_hr_payroll -->|deepens| erp_inventory_supply_chain
+      erp_hr_payroll -->|deepens| erp_implementation_tco
+      erp_implementation_tco -->|deepens| erp_foundations
+      erp_implementation_tco -->|deepens| market_uk_eu_landscape
+      erp_implementation_tco -->|deepens| erp_finance_close
+      erp_implementation_tco -->|deepens| erp_inventory_supply_chain
+      erp_implementation_tco -->|deepens| erp_hr_payroll
     ```
 
 ## Machine-readable exports

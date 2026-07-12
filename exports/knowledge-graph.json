@@ -277,6 +277,93 @@
         "crm-service-case-management",
         "erp-foundations"
       ]
+    },
+    {
+      "id": "erp-finance-close",
+      "title": "ERP Finance & Financial Close (UK & EU): Capabilities & Design Gaps",
+      "topic": "ERP Finance & Financial Close",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/02-erp/erp-finance-close.md",
+      "category": "ERP",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "erp-foundations",
+        "erp-inventory-supply-chain",
+        "erp-hr-payroll",
+        "erp-implementation-tco",
+        "crm-foundations"
+      ]
+    },
+    {
+      "id": "erp-inventory-supply-chain",
+      "title": "ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps",
+      "topic": "ERP Inventory & Supply Chain",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/02-erp/erp-inventory-supply-chain.md",
+      "category": "ERP",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "erp-foundations",
+        "erp-finance-close",
+        "erp-hr-payroll",
+        "erp-implementation-tco",
+        "fsm-work-orders-parts"
+      ]
+    },
+    {
+      "id": "erp-hr-payroll",
+      "title": "ERP HR & Payroll (UK & EU): Capabilities & Design Gaps",
+      "topic": "ERP HR & Payroll (UK/EU)",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/02-erp/erp-hr-payroll.md",
+      "category": "ERP",
+      "document_type": "capability-deep-dive",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "erp-foundations",
+        "erp-finance-close",
+        "erp-inventory-supply-chain",
+        "erp-implementation-tco"
+      ]
+    },
+    {
+      "id": "erp-implementation-tco",
+      "title": "ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap",
+      "topic": "ERP Implementation, Cost & Failure Risk",
+      "tier": "2",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/02-erp/erp-implementation-tco.md",
+      "category": "ERP",
+      "document_type": "gap-analysis",
+      "review_due": "2027-07-12",
+      "created": "2026-07-12",
+      "related": [
+        "erp-foundations",
+        "erp-finance-close",
+        "erp-inventory-supply-chain",
+        "erp-hr-payroll",
+        "market-uk-eu-landscape"
+      ]
     }
   ],
   "edges": [
@@ -620,6 +707,120 @@
       "from": "crm-data-integration",
       "to": "erp-foundations",
       "rel": "deepens; supplies data model/dedupe to; provides record accuracy/consent-data model for; governs data quality for; syncs master data with",
+      "target": "known"
+    },
+    {
+      "from": "erp-finance-close",
+      "to": "erp-foundations",
+      "rel": "deepens; shares finance core with; reconciles payroll postings from; priced/scoped by; receives AR/customer master data from",
+      "target": "known"
+    },
+    {
+      "from": "erp-finance-close",
+      "to": "erp-inventory-supply-chain",
+      "rel": "deepens; shares finance core with; reconciles payroll postings from; priced/scoped by; receives AR/customer master data from",
+      "target": "known"
+    },
+    {
+      "from": "erp-finance-close",
+      "to": "erp-hr-payroll",
+      "rel": "deepens; shares finance core with; reconciles payroll postings from; priced/scoped by; receives AR/customer master data from",
+      "target": "known"
+    },
+    {
+      "from": "erp-finance-close",
+      "to": "erp-implementation-tco",
+      "rel": "deepens; shares finance core with; reconciles payroll postings from; priced/scoped by; receives AR/customer master data from",
+      "target": "known"
+    },
+    {
+      "from": "erp-finance-close",
+      "to": "crm-foundations",
+      "rel": "deepens; shares finance core with; reconciles payroll postings from; priced/scoped by; receives AR/customer master data from",
+      "target": "known"
+    },
+    {
+      "from": "erp-inventory-supply-chain",
+      "to": "erp-foundations",
+      "rel": "deepens; posts valuation/costing into; sibling of; whose realisation cost is analysed in; shares inventory-accuracy seam with",
+      "target": "known"
+    },
+    {
+      "from": "erp-inventory-supply-chain",
+      "to": "erp-finance-close",
+      "rel": "deepens; posts valuation/costing into; sibling of; whose realisation cost is analysed in; shares inventory-accuracy seam with",
+      "target": "known"
+    },
+    {
+      "from": "erp-inventory-supply-chain",
+      "to": "erp-hr-payroll",
+      "rel": "deepens; posts valuation/costing into; sibling of; whose realisation cost is analysed in; shares inventory-accuracy seam with",
+      "target": "known"
+    },
+    {
+      "from": "erp-inventory-supply-chain",
+      "to": "erp-implementation-tco",
+      "rel": "deepens; posts valuation/costing into; sibling of; whose realisation cost is analysed in; shares inventory-accuracy seam with",
+      "target": "known"
+    },
+    {
+      "from": "erp-inventory-supply-chain",
+      "to": "fsm-work-orders-parts",
+      "rel": "deepens; posts valuation/costing into; sibling of; whose realisation cost is analysed in; shares inventory-accuracy seam with",
+      "target": "known"
+    },
+    {
+      "from": "erp-hr-payroll",
+      "to": "erp-foundations",
+      "rel": "deepens; posts labour cost/liabilities into; sibling of; adds statutory/integration burden to",
+      "target": "known"
+    },
+    {
+      "from": "erp-hr-payroll",
+      "to": "erp-finance-close",
+      "rel": "deepens; posts labour cost/liabilities into; sibling of; adds statutory/integration burden to",
+      "target": "known"
+    },
+    {
+      "from": "erp-hr-payroll",
+      "to": "erp-inventory-supply-chain",
+      "rel": "deepens; posts labour cost/liabilities into; sibling of; adds statutory/integration burden to",
+      "target": "known"
+    },
+    {
+      "from": "erp-hr-payroll",
+      "to": "erp-implementation-tco",
+      "rel": "deepens; posts labour cost/liabilities into; sibling of; adds statutory/integration burden to",
+      "target": "known"
+    },
+    {
+      "from": "erp-implementation-tco",
+      "to": "erp-foundations",
+      "rel": "deepens; situated within; scopes failure risk for",
+      "target": "known"
+    },
+    {
+      "from": "erp-implementation-tco",
+      "to": "market-uk-eu-landscape",
+      "rel": "deepens; situated within; scopes failure risk for",
+      "target": "known"
+    },
+    {
+      "from": "erp-implementation-tco",
+      "to": "erp-finance-close",
+      "rel": "deepens; situated within; scopes failure risk for",
+      "target": "known"
+    },
+    {
+      "from": "erp-implementation-tco",
+      "to": "erp-inventory-supply-chain",
+      "rel": "deepens; situated within; scopes failure risk for",
+      "target": "known"
+    },
+    {
+      "from": "erp-implementation-tco",
+      "to": "erp-hr-payroll",
+      "rel": "deepens; situated within; scopes failure risk for",
       "target": "known"
     }
   ]

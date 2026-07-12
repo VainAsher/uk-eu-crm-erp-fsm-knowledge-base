@@ -6,7 +6,21 @@ date-based releases (see `RELEASE_HISTORY.md`).
 
 ## [Unreleased]
 
-*Cluster 3 frozen. Next: ERP depth, then cross-cutting (integration, data protection, AI).*
+*Cluster 4 frozen. Next (final): cross-cutting — integration, data protection/residency, AI/automation.*
+
+## [0.5.0] — 2026-07-13
+
+### Added (Cluster 4 — ERP depth; auto-approved on green QA)
+
+- `docs/02-erp/erp-finance-close.md` — the close is the least-native layer; reconciliation/consolidation sold as separate EPM; MTD/ViDA/Peppol/SAF-T. Medium.
+- `docs/02-erp/erp-inventory-supply-chain.md` — inventory accuracy, MRP rigidity, post-Brexit customs (EORI/Intrastat/CDS), GTIN traceability, bullwhip. Medium.
+- `docs/02-erp/erp-hr-payroll.md` — HR and payroll as "two products wearing one badge"; RTI/auto-enrolment/SSP-SMP; native-vs-integration. Medium.
+- `docs/02-erp/erp-implementation-tco.md` — the cost-of-realisation gap; documented public failures (Lidl €500m, Birmingham ~£216.5m, Surrey, Revlon, Hershey); statistics attributed as directional. Medium.
+
+### Changed
+
+- `scripts/check_links.py` — allowlist +unit4.com (vendor bot-block caught in independent verification).
+- `MASTER_INDEX`, `GLOSSARY` (+28 terms), `SOURCE_REGISTRY` (+20 keys) merged; exports + site regenerated. **All three product categories (CRM, ERP, FSM) now fully deep.**
 
 ## [0.4.0] — 2026-07-12
 
