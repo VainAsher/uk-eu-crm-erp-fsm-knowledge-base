@@ -26,6 +26,8 @@ jobs:
       - run: pip install pyyaml
       - name: Validate documents
         run: python scripts/validate.py
+      - name: Audit genre discipline (evidence vs judgement)
+        run: python scripts/audit_genre.py --strict
       - name: Build exports & validate cross-references
         run: python scripts/build_graph.py
       - name: Build RAG export

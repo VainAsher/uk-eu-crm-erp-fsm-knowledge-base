@@ -6,7 +6,20 @@ date-based releases (see `RELEASE_HISTORY.md`).
 
 ## [Unreleased]
 
-*Taxonomy complete (20 docs). Publishing to public GitHub Pages (user-authorised 2026-07-14).*
+### Process hardening (make quality model-independent, for lower-powered workers)
+
+- `scripts/audit_genre.py` — new gate mechanising the "judgement ≠ fact" rule:
+  every gap must carry Evidence basis / Confidence / So what; evidence sections
+  must cite; each Confidence must be High/Medium/Low. Format-agnostic. Wired into
+  CI (`qa.yml`) as `--strict`.
+- `prompts/worker_contract.md` — new binding worker spec: write-file-first
+  (crash-safety), canonical gap block, confidence rubric with a "no High on
+  evidence-absence/vendor-marketing" floor, pre-seeded source bot-block list,
+  a four-command self-check gate, and a machine-readable JSON return.
+- `templates/document_template.md` — Assessed Design Gaps now shows the canonical
+  `## Gap N` worked block inline (examples beat prose for weaker models).
+- `check_links.py` allowlist pre-seeded with the known review-site/vendor
+  bot-blocks; `build_graph.py` CSV pinned to LF + `.gitattributes` (CI parity).
 
 ## [0.6.0] — 2026-07-14
 

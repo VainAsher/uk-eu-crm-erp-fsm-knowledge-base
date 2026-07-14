@@ -107,14 +107,24 @@ evidence, not your opinion — attribute every pain point to a source.
 
 # Assessed Design Gaps
 
-**Judgement layer — label it.** The analytical core. For each gap:
+**Judgement layer — label it.** The analytical core. Repeat the block below for
+each gap. Use a `##` heading (not `###`) and keep the four bold bullets — the
+genre auditor (`scripts/audit_genre.py`) enforces Evidence basis / Confidence /
+So what on every gap. Never present a gap as though it were a cited fact.
 
-- **Gap:** a one-line statement of what current designs miss.
-- **Evidence basis:** which documented capabilities / pain points above support it.
-- **Confidence:** High / Medium / Low for *this specific gap*.
-- **So what:** the practical consequence for users or buyers.
+## Gap 1 — <one-line statement of what current designs miss>
 
-Never present a gap as though it were a cited fact.
+- **Gap:** <the shortfall, in one or two sentences>.
+- **Evidence basis:** <which cited Documented-Capability / Pain-Point items above support this> [1][2].
+- **Confidence:** <High | Medium | Low>. <one sentence on why — and per the rubric, a gap resting only on evidence-absence or vendor marketing cannot exceed Medium>.
+- **So what:** <the practical consequence for a buyer or user>.
+
+## Gap 2 — <…>
+
+- **Gap:** …
+- **Evidence basis:** … [n].
+- **Confidence:** <High | Medium | Low>. …
+- **So what:** …
 
 # Opportunity & Recommendations
 

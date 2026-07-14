@@ -59,6 +59,9 @@ The reusable QA toolchain (run before approving any document; also runs in CI):
 
 - `scripts/validate.py [FILE ...]` — front matter + 23-section structure +
   citation integrity. Accepts specific files or defaults to all of `docs/`.
+- `scripts/audit_genre.py [--strict] [FILE ...]` — mechanises the genre rule:
+  every gap carries Evidence basis / Confidence / So what, evidence sections
+  cite, and each Confidence is High/Medium/Low. `--strict` gates CI.
 - `scripts/check_links.py FILE ...` — every URL resolves (GET; bot-block allowlist).
 - `scripts/build_graph.py` — knowledge graph + capability/gap matrix + coverage;
   fails if a cross-reference points at a non-existent, non-planned document.
@@ -73,5 +76,10 @@ staleness checks plus markdownlint on push; link checking runs on schedule.
 
 1. `prompts/bootstrap.md` seeds the pipeline (roles, rules, FIRST TASK = review).
 2. `prompts/work_order.md` scopes a single document.
-3. plan → research → evidence → draft → QA → citation audit → link validation →
+3. `prompts/worker_contract.md` is the **binding, checklist-driven spec every
+   worker follows** — write-file-first, the evidence/judgement rule, the canonical
+   gap block, the confidence rubric, the source rules, the self-check gate, and a
+   machine-readable JSON return. It is written so quality comes from the process,
+   not model cleverness; give it to every worker verbatim.
+4. plan → research → evidence → draft → QA → citation audit → link validation →
    merge → **human gate** → freeze + tag → publish.
