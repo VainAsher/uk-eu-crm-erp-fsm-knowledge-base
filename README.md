@@ -40,5 +40,7 @@ python scripts/build_site.py               # generate MkDocs site
 
 ## Status
 
-Bootstrapped; taxonomy proposed; **awaiting scope approval** before document
-generation begins. See `PROJECT_HANDOVER.md`.
+**Complete and published** — 20 documents across CRM, ERP, FSM, market and
+cross-cutting (releases 0.2.0–0.6.0). Live site:
+<https://vainasher.github.io/uk-eu-crm-erp-fsm-knowledge-base/>. Now in
+maintenance / review-cycle mode. See `PROJECT_STATUS.md`.

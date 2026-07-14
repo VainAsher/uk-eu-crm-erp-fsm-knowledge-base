@@ -1,9 +1,11 @@
 # Project Status
 
 **Last updated:** 2026-07-12
-**Maturity:** Stage 9 of 10 — *20 documents frozen; **full taxonomy complete**
-(4 foundations + 5 FSM + 4 CRM + 4 ERP + 3 cross-cutting; releases 0.2.0–0.6.0).
-Publishing to public GitHub Pages (user-authorised 2026-07-14).*
+**Maturity:** Stage 10 of 10 (complete) — *20 documents frozen, **full taxonomy
+complete** (4 foundations + 5 FSM + 4 CRM + 4 ERP + 3 cross-cutting; releases
+0.2.0–0.6.0). **Published & live** at
+<https://vainasher.github.io/uk-eu-crm-erp-fsm-knowledge-base/> — public repo,
+CI (qa.yml) + Pages (pages.yml) green. Now in maintenance / review-cycle mode.*
 
 ## Maturity model
 
