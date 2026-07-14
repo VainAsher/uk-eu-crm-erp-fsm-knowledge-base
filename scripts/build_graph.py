@@ -179,7 +179,9 @@ COLUMNS = ["id", "title", "topic", "tier", "market", "document_type",
 def write_matrix(nodes: dict[str, dict]) -> None:
     rows = [{c: (n.get(c) or "") for c in COLUMNS} for n in nodes.values()]
     with (OUT / "capability-matrix.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLUMNS)
+        # lineterminator="\n" keeps the CSV LF on every platform so the CI
+        # staleness check (which regenerates on Linux) matches the committed file.
+        w = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     write_json(OUT / "capability-matrix.json", rows)
