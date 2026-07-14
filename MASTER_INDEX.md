@@ -3,7 +3,7 @@
 Catalogue of all knowledge-base documents. Updated by the orchestrator after
 every approved document.
 
-**Last updated:** 2026-07-12 — Cluster 4 (4 ERP depth docs) approved & frozen at v1.0.0 (release 0.5.0). **17 documents.**
+**Last updated:** 2026-07-14 — Cluster 5 (3 cross-cutting docs) approved & frozen at v1.0.0 (release 0.6.0). **20 documents — taxonomy complete.**
 
 ## Legend
 
@@ -32,6 +32,9 @@ Category: `CRM` · `ERP` · `FSM` · `Cross-cutting` · `Market`
 | erp-inventory-supply-chain | ERP Inventory & Supply Chain (UK & EU): Capabilities & Design Gaps | ERP Inventory & Supply Chain | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-inventory-supply-chain.md` |
 | erp-hr-payroll | ERP HR & Payroll (UK & EU): Capabilities & Design Gaps | ERP HR & Payroll (UK/EU) | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-hr-payroll.md` |
 | erp-implementation-tco | ERP Implementation, Cost & Failure Risk (UK & EU): The Cost-of-Realisation Gap | ERP Implementation, Cost & Failure Risk | 2 | UK, EU | 1.0.0 | approved | Medium | `docs/02-erp/erp-implementation-tco.md` |
+| integration-platform-architecture | Integration & Platform Architecture across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps | Integration & Platform Architecture | 3 | UK, EU | 1.0.0 | approved | Medium | `docs/05-cross-cutting/integration-platform-architecture.md` |
+| data-protection-residency | Data Protection, Residency & Compliance across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps | Data Protection, Residency & Compliance | 3 | UK, EU | 1.0.0 | approved | Medium | `docs/05-cross-cutting/data-protection-residency.md` |
+| ai-automation | AI & Automation across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps | AI & Automation in CRM/ERP/FSM | 3 | UK, EU | 1.0.0 | approved | Low | `docs/05-cross-cutting/ai-automation.md` |
 
 ## Topic coverage
 
@@ -57,9 +60,9 @@ sub-topics beneath each category.
 | ERP inventory & supply chain | ERP | ✅ `erp-inventory-supply-chain` (v1.0.0) |
 | ERP HR & payroll (UK/EU) | ERP | ✅ `erp-hr-payroll` (v1.0.0) |
 | ERP implementation, cost & failure risk | ERP | ✅ `erp-implementation-tco` (v1.0.0) |
-| Integration & platform architecture | Cross-cutting | planned |
-| Data protection, residency & compliance | Cross-cutting | planned |
-| AI & automation in CRM/ERP/FSM | Cross-cutting | planned |
+| Integration & platform architecture | Cross-cutting | ✅ `integration-platform-architecture` (v1.0.0) |
+| Data protection, residency & compliance | Cross-cutting | ✅ `data-protection-residency` (v1.0.0) |
+| AI & automation in CRM/ERP/FSM | Cross-cutting | ✅ `ai-automation` (v1.0.0) |
 
 ## Knowledge graph (cross-references)
 
@@ -82,3 +85,6 @@ sub-topics beneath each category.
 - `erp-inventory-supply-chain` → *deepens* → `erp-foundations`; *posts valuation/costing into* → `erp-finance-close`; *sibling of* → `erp-hr-payroll`; *whose realisation cost is analysed in* → `erp-implementation-tco`; *shares inventory-accuracy seam with* → `fsm-work-orders-parts`
 - `erp-hr-payroll` → *deepens* → `erp-foundations`; *posts labour cost/liabilities into* → `erp-finance-close`; *sibling of* → `erp-inventory-supply-chain`; *adds statutory/integration burden to* → `erp-implementation-tco`
 - `erp-implementation-tco` → *deepens* → `erp-foundations`; *situated within* → `market-uk-eu-landscape`; *scopes failure risk for* → `erp-finance-close`, `erp-inventory-supply-chain`, `erp-hr-payroll`
+- `integration-platform-architecture` → *synthesises* → `crm-foundations`, `erp-foundations`, `fsm-foundations`; *extends* → `crm-data-integration`; *carries DSAR/replication seam for* → `data-protection-residency`; *plumbs* → `ai-automation`
+- `data-protection-residency` → *synthesises* → `crm-foundations`, `erp-foundations`, `fsm-foundations`; *extends* → `crm-marketing-automation-consent`; *contextualised by* → `market-uk-eu-landscape`; *depends on* → `integration-platform-architecture`; *governs* → `ai-automation`
+- `ai-automation` → *synthesises* → `crm-foundations`, `erp-foundations`, `fsm-foundations`; *extends* → `crm-sales-lead-management`, `crm-service-case-management`, `fsm-assets-iot-predictive`; *governed by* → `data-protection-residency`; *plumbed by* → `integration-platform-architecture`

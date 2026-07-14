@@ -59,5 +59,9 @@ nav:
       - "FSM Mobile Experience & Offline Operation (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-mobile-offline.md
       - "FSM Scheduling & Dispatch (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-scheduling-dispatch.md
       - "FSM Work Orders, Parts & Returns (UK & EU): Capabilities & Design Gaps": 03-fsm/fsm-work-orders-parts.md
+  - "Class 3 — Gap analyses":
+      - "AI & Automation across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps": 05-cross-cutting/ai-automation.md
+      - "Data Protection, Residency & Compliance across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps": 05-cross-cutting/data-protection-residency.md
+      - "Integration & Platform Architecture across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps": 05-cross-cutting/integration-platform-architecture.md
   - "Class 4 — Cross-cutting & market context":
       - "CRM / ERP / FSM in the UK & EU: Market Structure & Vendor Landscape": 04-market/market-uk-eu-landscape.md

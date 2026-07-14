@@ -236,5 +236,47 @@
     "confidence": "Medium",
     "review_due": "2027-07-12",
     "path": "docs/02-erp/erp-implementation-tco.md"
+  },
+  {
+    "id": "integration-platform-architecture",
+    "title": "Integration & Platform Architecture across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+    "topic": "Integration & Platform Architecture",
+    "tier": "3",
+    "market": "UK, EU",
+    "document_type": "gap-analysis",
+    "category": "Cross-cutting",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-13",
+    "path": "docs/05-cross-cutting/integration-platform-architecture.md"
+  },
+  {
+    "id": "data-protection-residency",
+    "title": "Data Protection, Residency & Compliance across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+    "topic": "Data Protection, Residency & Compliance",
+    "tier": "3",
+    "market": "UK, EU",
+    "document_type": "gap-analysis",
+    "category": "Cross-cutting",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Medium",
+    "review_due": "2027-07-13",
+    "path": "docs/05-cross-cutting/data-protection-residency.md"
+  },
+  {
+    "id": "ai-automation",
+    "title": "AI & Automation across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+    "topic": "AI & Automation in CRM/ERP/FSM",
+    "tier": "3",
+    "market": "UK, EU",
+    "document_type": "gap-analysis",
+    "category": "Cross-cutting",
+    "version": "1.0.0",
+    "status": "approved",
+    "confidence": "Low",
+    "review_due": "2027-07-13",
+    "path": "docs/05-cross-cutting/ai-automation.md"
   }
 ]

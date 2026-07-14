@@ -6,7 +6,20 @@ date-based releases (see `RELEASE_HISTORY.md`).
 
 ## [Unreleased]
 
-*Cluster 4 frozen. Next (final): cross-cutting — integration, data protection/residency, AI/automation.*
+*Taxonomy complete (20 docs). Publishing to public GitHub Pages (user-authorised 2026-07-14).*
+
+## [0.6.0] — 2026-07-14
+
+### Added (Cluster 5 — cross-cutting, final; auto-approved on green QA)
+
+- `docs/05-cross-cutting/integration-platform-architecture.md` — the CRM↔ERP↔FSM seams; iPaaS cost; no shared master-data model; "the stack has no owner of its seams". Medium.
+- `docs/05-cross-cutting/data-protection-residency.md` — DSAR/erasure propagation across systems; residency vs sovereignty (Schrems II / CLOUD Act); sub-processor sprawl; ISO 27001/27701/SOC 2. Medium.
+- `docs/05-cross-cutting/ai-automation.md` — AI across the stack; value-vs-hype asymmetry; AI Act / Art. 22 governance under-built; **Low** (honest, given AI hype).
+
+### Changed
+
+- `scripts/check_links.py` — allowlist +make.com, +pipedrive.com (vendor bot-blocks); fixed a dead ISO 20022 citation (repointed to Bank of England).
+- `MASTER_INDEX`, `GLOSSARY` (+7 terms), `SOURCE_REGISTRY` (+7 keys) merged; exports + site regenerated. **Full taxonomy complete — 20 documents across CRM, ERP, FSM, market and cross-cutting.**
 
 ## [0.5.0] — 2026-07-13
 

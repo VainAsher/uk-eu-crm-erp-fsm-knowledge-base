@@ -364,6 +364,75 @@
         "erp-hr-payroll",
         "market-uk-eu-landscape"
       ]
+    },
+    {
+      "id": "integration-platform-architecture",
+      "title": "Integration & Platform Architecture across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+      "topic": "Integration & Platform Architecture",
+      "tier": "3",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/05-cross-cutting/integration-platform-architecture.md",
+      "category": "Cross-cutting",
+      "document_type": "gap-analysis",
+      "review_due": "2027-07-13",
+      "created": "2026-07-13",
+      "related": [
+        "crm-foundations",
+        "erp-foundations",
+        "fsm-foundations",
+        "crm-data-integration"
+      ]
+    },
+    {
+      "id": "data-protection-residency",
+      "title": "Data Protection, Residency & Compliance across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+      "topic": "Data Protection, Residency & Compliance",
+      "tier": "3",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Medium",
+      "path": "docs/05-cross-cutting/data-protection-residency.md",
+      "category": "Cross-cutting",
+      "document_type": "gap-analysis",
+      "review_due": "2027-07-13",
+      "created": "2026-07-13",
+      "related": [
+        "crm-foundations",
+        "erp-foundations",
+        "fsm-foundations",
+        "crm-marketing-automation-consent",
+        "market-uk-eu-landscape",
+        "crm-data-integration"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI & Automation across CRM/ERP/FSM (UK & EU): Capabilities & Design Gaps",
+      "topic": "AI & Automation in CRM/ERP/FSM",
+      "tier": "3",
+      "market": "UK, EU",
+      "version": "1.0.0",
+      "status": "approved",
+      "confidence": "Low",
+      "path": "docs/05-cross-cutting/ai-automation.md",
+      "category": "Cross-cutting",
+      "document_type": "gap-analysis",
+      "review_due": "2027-07-13",
+      "created": "2026-07-13",
+      "related": [
+        "crm-foundations",
+        "erp-foundations",
+        "fsm-foundations",
+        "crm-sales-lead-management",
+        "crm-service-case-management",
+        "fsm-assets-iot-predictive",
+        "data-protection-residency",
+        "integration-platform-architecture"
+      ]
     }
   ],
   "edges": [
@@ -821,6 +890,138 @@
       "from": "erp-implementation-tco",
       "to": "erp-hr-payroll",
       "rel": "deepens; situated within; scopes failure risk for",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "crm-foundations",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "erp-foundations",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "fsm-foundations",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "crm-data-integration",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "data-protection-residency",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "integration-platform-architecture",
+      "to": "ai-automation",
+      "rel": "synthesises; extends; carries DSAR/replication seam for; plumbs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "crm-foundations",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "erp-foundations",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "fsm-foundations",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "crm-marketing-automation-consent",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "market-uk-eu-landscape",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "integration-platform-architecture",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "ai-automation",
+      "rel": "synthesises; extends; contextualised by; depends on; governs",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "crm-foundations",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "erp-foundations",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "fsm-foundations",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "crm-sales-lead-management",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "crm-service-case-management",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "fsm-assets-iot-predictive",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "data-protection-residency",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "ai-automation",
+      "to": "integration-platform-architecture",
+      "rel": "synthesises; extends; governed by; plumbed by",
+      "target": "known"
+    },
+    {
+      "from": "data-protection-residency",
+      "to": "crm-data-integration",
+      "rel": "related",
       "target": "known"
     }
   ]

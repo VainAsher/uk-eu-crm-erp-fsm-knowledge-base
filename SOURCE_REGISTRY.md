@@ -114,3 +114,9 @@ are stable; reuse an existing key rather than minting a duplicate.
 | ms-d365-period-close-workspace | D365 Finance: Financial period close workspace | Primary | Microsoft | https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-period-close-workspace |
 | blackline-fcm | Financial Close Management | Analyst | BlackLine | https://www.blackline.com/solutions/financial-close-management/ |
 | oecd-saf-t | Guidance for the Standard Audit File — Tax, v2.0 | Primary | OECD | https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/cc/ccd3b76ffdaf3c1f3e185a390dba41be2876b0e826925278bbb3e62ad37442bf.pdf |
+| ico-international-transfers | International transfers (UK GDPR): IDTA / Addendum / TRA | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/ |
+| eurlex-scc-2021-914 | Commission Implementing Decision (EU) 2021/914 (Standard Contractual Clauses) | Primary | EUR-Lex | https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj |
+| ico-right-of-access | Right of access (subject access requests) | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/ |
+| ico-ropa-documentation | Documentation (Article 30 records of processing) | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/ |
+| ico-controller-processor-contracts | Contracts and liabilities (Article 28 / sub-processors) | Primary | ICO | https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/contracts/ |
+| doj-cloud-act | CLOUD Act resources | Primary | US Department of Justice | https://www.justice.gov/criminal/cloud-act-resources |

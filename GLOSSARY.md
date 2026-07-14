@@ -109,3 +109,10 @@ vendor's canonical usage), cite its source key from `SOURCE_REGISTRY.md`.
 | Close checklist / task management | A governed, dependency-aware list of close tasks with owners, due dates and status. | ms-d365-period-close-workspace |
 | Financial close management (FCM) | Software category automating reconciliation, close tasks and consolidation on top of or beside the ERP ledger. | blackline-fcm |
 | SAF-T (Standard Audit File for Tax) | OECD-defined XML schema for handing accounting data to a tax authority/auditor; scope varies by EU member state. | oecd-saf-t |
+| Data residency | Where personal data is physically stored and processed — a geography choice; distinct from sovereignty. | ico-international-transfers |
+| Data sovereignty | Whose law can compel access to data, regardless of where it is stored; EU residency does not by itself confer sovereignty (Schrems II; US CLOUD Act). | edpb-schrems2-recs |
+| Transfer instrument (SCC / IDTA) | The legal mechanism making a restricted transfer lawful — adequacy, the EU 2021 Standard Contractual Clauses, or the UK IDTA/Addendum. | eurlex-scc-2021-914 |
+| DSAR propagation | Executing an access or erasure request across every system holding the person's data (CRM + ERP + FSM + warehouse + backups), not just the system of entry. | ico-right-of-access |
+| ROPA (Records of Processing Activities) | The controller/processor register of processing activities required by UK/EU GDPR Article 30. | ico-ropa-documentation |
+| Sub-processor | A third party a vendor engages to process customer personal data; the controller needs visibility and objection rights (Article 28). | ico-controller-processor-contracts |
+| US CLOUD Act | US law enabling US-jurisdiction orders for data held abroad; the sovereignty exposure that EU residency alone does not remove. | doj-cloud-act |

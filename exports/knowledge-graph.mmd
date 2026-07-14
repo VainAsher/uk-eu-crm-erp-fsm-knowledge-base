@@ -19,6 +19,11 @@ graph LR
     fsm_scheduling_dispatch["fsm-scheduling-dispatch"]
     fsm_work_orders_parts["fsm-work-orders-parts"]
   end
+  subgraph Tier3["Tier 3"]
+    ai_automation["ai-automation"]
+    data_protection_residency["data-protection-residency"]
+    integration_platform_architecture["integration-platform-architecture"]
+  end
   subgraph Tier4["Tier 4"]
     market_uk_eu_landscape["market-uk-eu-landscape"]
   end
@@ -98,3 +103,25 @@ graph LR
   erp_implementation_tco -->|deepens| erp_finance_close
   erp_implementation_tco -->|deepens| erp_inventory_supply_chain
   erp_implementation_tco -->|deepens| erp_hr_payroll
+  integration_platform_architecture -->|synthesises| crm_foundations
+  integration_platform_architecture -->|synthesises| erp_foundations
+  integration_platform_architecture -->|synthesises| fsm_foundations
+  integration_platform_architecture -->|synthesises| crm_data_integration
+  integration_platform_architecture -->|synthesises| data_protection_residency
+  integration_platform_architecture -->|synthesises| ai_automation
+  data_protection_residency -->|synthesises| crm_foundations
+  data_protection_residency -->|synthesises| erp_foundations
+  data_protection_residency -->|synthesises| fsm_foundations
+  data_protection_residency -->|synthesises| crm_marketing_automation_consent
+  data_protection_residency -->|synthesises| market_uk_eu_landscape
+  data_protection_residency -->|synthesises| integration_platform_architecture
+  data_protection_residency -->|synthesises| ai_automation
+  ai_automation -->|synthesises| crm_foundations
+  ai_automation -->|synthesises| erp_foundations
+  ai_automation -->|synthesises| fsm_foundations
+  ai_automation -->|synthesises| crm_sales_lead_management
+  ai_automation -->|synthesises| crm_service_case_management
+  ai_automation -->|synthesises| fsm_assets_iot_predictive
+  ai_automation -->|synthesises| data_protection_residency
+  ai_automation -->|synthesises| integration_platform_architecture
+  data_protection_residency -->|related| crm_data_integration

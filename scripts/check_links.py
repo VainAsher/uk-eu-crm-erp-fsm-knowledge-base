@@ -56,6 +56,10 @@ BOT_BLOCK_HOSTS = {
     "help.sap.com",
     "www.unit4.com",
     "unit4.com",
+    "www.make.com",
+    "make.com",
+    "www.pipedrive.com",
+    "pipedrive.com",
 }
 
 DEFAULT_PATHS = [
